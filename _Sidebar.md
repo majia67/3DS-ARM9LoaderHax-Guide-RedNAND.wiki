@@ -1,23 +1,23 @@
-[首页](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/%E9%A6%96%E9%A1%B5)    
-[FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
-[Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
-**[准备工作](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)**
+[首页](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki)    
+[常见问题](https://github.com/Plailect/Guide/wiki/FAQ)    
+[问题排查](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
+**[准备工作](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Get-Started)**
 
 
-[OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
-[NAND Size](https://github.com/Plailect/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
+[OTP相关信息](https://github.com/Plailect/Guide/wiki/OTP-Info)    
+[NAND大小](https://github.com/Plailect/Guide/wiki/NAND-Size)    
+[设备信息](https://github.com/Plailect/Guide/wiki/Device-Info)    
 
 
-[Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
-[Part 2 - Downgrading](https://github.com/Plailect/Guide/wiki/Part-2-(Downgrading))    
-[Part 3 - RedNAND](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND))    
-[Part 4 - Getting the OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    
-[Part 5 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
+[第一部分 - 自制程序](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
+[第二部分 - 降级](https://github.com/Plailect/Guide/wiki/Part-2-(Downgrading))    
+[第三部分 - 虚拟系统](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND))    
+[第四部分 - 获取OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    
+[第五部分 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
 
-[9.2.0 Update](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
-[Region Changing](https://github.com/Plailect/Guide/wiki/Region-Changing)      
-[Hardmod Downgrade](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)
+[升级至系统版本9.2.0](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
+[区域变更](https://github.com/Plailect/Guide/wiki/Region-Changing)      
+[硬降级](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)
 
-[Donations](https://github.com/Plailect/Guide/wiki/Donations)    
-[Credits](https://github.com/Plailect/Guide/wiki/Credits)    
+[打赏](https://github.com/Plailect/Guide/wiki/Donations)    
+[致谢](https://github.com/Plailect/Guide/wiki/Credits)    
