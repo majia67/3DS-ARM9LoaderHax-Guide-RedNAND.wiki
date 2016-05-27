@@ -1,7 +1,7 @@
-[Home](https://github.com/Plailect/Guide/wiki)    
+[首页](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/%E9%A6%96%E9%A1%B5)    
 [FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
 [Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
-**[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
+**[准备工作](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)**
 
 
 [OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
