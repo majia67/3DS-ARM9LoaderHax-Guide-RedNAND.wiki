@@ -1,4 +1,4 @@
-This part of the guide will use two terms you must be familiar with in order to understand what's going on: SysNAND and RedNAND (named for redirected NAND). The term SysNAND refers to a physical chip inside your 3DS which contains all system software, the OS, the bootloader, and so on (games, themes, and save files for installed games are stored and encrypted on the SD card). Doing something sketchy to your SysNAND, even if it's just removing a system title, can result in a bricked 3DS (it becomes as useful as a brick).
+这部分的教程要用到两个你必须熟悉的术语，以便理解当前发生了什么：SysNAND和RedNAND（意为redirected NAND）。SysNAND指的是3DS内部的一个物理芯片中存储的所有系统软件，包括操作系统、启动器等等（安装版游戏的数据、主题和存档都加密保存在SD卡上）。如果你一不小心破坏了你的SysNAND，哪怕只是移除了一个系统组件（system title），都会造成3DS变砖（也就是仅能当砖头使用）。
 
 Because of this, we keep the 9.2.0 SysNAND as it is, but we copy it to a partition on your SD card then redirect to it when any Custom Firmware (CFW) is launched. Using this method, you can unlink theses two NANDs and have a fully exploitable 9.2.0 system that can launch a secondary OS at the latest version which is then patched to allow exploits to work.
 
