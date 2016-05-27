@@ -31,39 +31,39 @@ NAND本身*不保存* 任何用户数据（游戏、存档、dlc（downloadable 
 * 最新版的[EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * 最新版的[TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
 * 最新版的[Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
-* *New 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
-* *Old 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
+* *新3DS:*
+    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing))压缩包
+* *老3DS:*
+    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing))压缩包
 
 #### 具体步骤
 
 1. 将`slot0x11key96.bin`和`slot0x25keyX.bin`拷贝到你的SD卡根目录
 2. 从Luma3DS压缩包中，拷贝`Luma3DS.dat`文件，`3ds`文件夹和`luma`文件夹到你的SD卡根目录
 3. **从Luma3DS NTR Firmware压缩包中拷贝`firmware.bin`到你SD卡上面的`/luma/`文件夹下**
-1. 从EmuNAND9压缩包中拷贝并覆盖`3ds`文件夹到你的SD卡根目录
-2. 从TinyFormat压缩包中拷贝`TinyFormat`文件夹到你SD卡上面的`3ds`文件夹下
-3. **将你SD上的所有文件备份到电脑上。所有的文件在下一步将会被删除**
-4. 将你的SD卡重新插回你的3DS，使用你的进入方式进入HBL
-5. 打开EmuNAND9 **(这可能需要多试几次。如果你试了很多很多次还是不行，你可以重新进行一次降级，确保之前的步骤均正确)**
-6. 选择"Complete RedNAND setup"选项
-9. 忽略`starter.bin`的提示，按A键继续
-9. 确认并等待完成
-8. 在主菜单按下Select键，弹出你的SD卡
-9. 将你的SD卡插入电脑，把之前备份的文件都拷贝回去
-10. 重新插回你的SD卡，然后按Start键重启
-11. 使用你的进入方式进入HBL
-12. 打开Luma3DS（有时会黑屏，再多试几次）
-14. 激活"Show current NAND in System Settings"选项
-15. 按下Start键引导RedNAND（每次你想引导RedNAND你都需要从HBL运行Luma3DS）
-13. 如果你进入了系统主界面，那么你已经成功地运行了RedNAND
-16. 重启进入SysNAND，使用你的进入方式进入HBL（menuhax总是可以从SysNAND启动HBL）
-17. 打开TinyFormat
-18. 按下Y键来格式化你的SysNAND（别担心，所有数据都保存在了RedNAND上）
-19. 完成初始化的步骤，但是不要登入你的Nintendo Network ID（NNID），因为你要让它只与你的RedNAND相连，以防止可能出现的冲突
-19. 重新在SysNAND上安装menuhax，因为格式化会破坏它
-14. 引导到RedNAND
-14. 打开系统设置
-13. **如果你没有在版本号前面看到"Emu"字样，那么你就不在RedNAND里面。不要升级，找找看哪里出了问题**
-10. 将你的**RedNAND**通过系统设置升级到最新版本（**一旦你退出了系统设置/SD卡管理，你就会回到SysNAND，所以在升级前务必确保你是在RedNAND中！**)
-15. 到目前为止，你都必须通过HBL来运行Luma3DS，并进一步引导RedNAND。完成本教程后你将开机后默认引导进入CFW SysNAND，而不是必须使用RedNAND
+4. 从EmuNAND9压缩包中拷贝并覆盖`3ds`文件夹到你的SD卡根目录
+5. 从TinyFormat压缩包中拷贝`TinyFormat`文件夹到你SD卡上面的`3ds`文件夹下
+6. **将你SD上的所有文件备份到电脑上。所有的文件在下一步将会被删除**
+7. 将你的SD卡重新插回你的3DS，使用你的进入方式进入HBL
+8. 打开EmuNAND9 **(这可能需要多试几次。如果你试了很多很多次还是不行，你可以重新进行一次降级，确保之前的步骤均正确)**
+9. 选择"Complete RedNAND setup"选项
+10. 忽略`starter.bin`的提示，按A键继续
+11. 确认并等待完成
+12. 在主菜单按下Select键，弹出你的SD卡
+13. 将你的SD卡插入电脑，把之前备份的文件都拷贝回去
+14. 重新插回你的SD卡，然后按Start键重启
+15. 使用你的进入方式进入HBL
+16. 打开Luma3DS（有时会黑屏，再多试几次）
+17. 激活"Show current NAND in System Settings"选项
+18. 按下Start键引导RedNAND（每次你想引导RedNAND你都需要从HBL运行Luma3DS）
+19. 如果你进入了系统主界面，那么你已经成功地运行了RedNAND
+20. 重启进入SysNAND，使用你的进入方式进入HBL（menuhax总是可以从SysNAND启动HBL）
+21. 打开TinyFormat
+22. 按下Y键来格式化你的SysNAND（别担心，所有数据都保存在了RedNAND上）
+23. 完成初始化的步骤，但是不要登入你的Nintendo Network ID（NNID），因为你要让它只与你的RedNAND相连，以防止可能出现的冲突
+24. 重新在SysNAND上安装menuhax，因为格式化会破坏它
+25. 引导到RedNAND
+26. 打开系统设置
+27. **如果你没有在版本号前面看到"Emu"字样，那么你就不在RedNAND里面。不要升级，找找看哪里出了问题**
+28. 将你的**RedNAND**通过系统设置升级到最新版本（**一旦你退出了系统设置/SD卡管理，你就会回到SysNAND，所以在升级前务必确保你是在RedNAND中！**)
+29. 到目前为止，你都必须通过HBL来运行Luma3DS，并进一步引导RedNAND。完成本教程后你将开机后默认引导进入CFW SysNAND，而不是必须使用RedNAND
