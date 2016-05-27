@@ -34,54 +34,54 @@
 
 有关3DS安全系统的更多介绍，参见[yifanlu](https://github.com/yifanlu/)的[博客](http://yifan.lu/2016/04/06/the-3ds-cryptosystem/)。
 
-#### What you need
+#### 准备工作
 
-* The Homebrew Launcher and an installed entrypoint (such as menuhax)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* The 9.2.0 firmware pack zip file for your device and region:
- +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY
-) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
- +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
- +    [New 3DS 9.2.0 - USA](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))        
+* HBL和一个已经安装的进入点（如menuhax）
+* 最新版本的[PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* 最新版本的[EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
+* 针对你的设备和区域的9.2.0系统固件包:
+ +    [新3DS 9.2.0 - 欧版](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY
+) ([镜像](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
+ +    [新3DS 9.2.0 - 日版](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
+) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
+ +    [新3DS 9.2.0 - 美版](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU
+) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))        
 ~    
- +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
+ +    [老3DS 或 2DS 9.2.0 - 欧版](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
+ +    [老 3DS 或 2DS 9.2.0 - 日版](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
+ +    [老 3DS 或 2DS 9.2.0 - 美版](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
 
-#### Instructions
+#### 具体步骤
 
-**If you are already on 9.2.0-20, skip to step 18.**
+**如果你的系统版本已经是9.2.0-20，跳到第18步开始。**
 
-1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (just in case something goes wrong unexpectedly)**
-1. Copy and merge the `3ds` folder from the PlaiSysUpdater zip to root of your SD card
-2. Copy and merge the `3ds` folder from the EmuNAND9 zip to root of your SD card
-2. Delete any existing `updates` folder from your SD card if there is one
-3. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Eject your SD card and put it back in your 3DS
-5. Boot into the Homebrew Launcher (if you followed the previous part, you can do this by holding D-Pad down on boot)    
-**If you are using supermysterychunkhax or smashbroshax as your entrypoint, you should open any homebrew application (such as menuhax_manager) then close it back to the Homebrew Launcher (which will fix memory contents). If you do not, svchax will not init properly.**
-6. Open PlaiSysUpdater
-7. If you do not see the button prompts, power off your 3DS by holding the power button and try again (this can take many tries)
-8. If you see button prompts, proceed
-9. Press Y to downgrade to 9.2.0
-10. Wait; do not touch anything even if it appears to freeze
-10. If, after around 30 seconds, it is still frozen, it is safe to power off and try again
-11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
-12. If you get an error in the middle of installation, follow the instructions in the beginning for partial downgrades
-13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
-14. If you get a black screen after downgrading, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
-14. When you have booted, change your theme to anything else, then change it back to remove the old menuhax version
-14. Reinstall menuhax using browserhax and the HomeBrew Launcher (you do not need to reconfigure, just press install in menuhax_manager)
-15. Check the system settings, you should be on 9.2.0
-16. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
-17. Open EmuNAND9 **(This can sometimes take a few tries)**
-18. Go to EmuNAND Manager Options, then backup SysNAND to `sysNAND.bin`
-20. Press Select on the main menu to eject your SD card
-21. Put your SD card in your computer, then copy `sysNAND.bin` to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-22. You can delete `sysNAND.bin` from your SD card after copying it
-23. Reinsert your SD card into your 3DS, then press Start to reboot
+1. **现在可以使用[存档管理器](https://github.com/meladroit/svdt/releases)来备份你认为重要的存档（以防万一）**
+2. 从PlaiSysUpdater压缩包中拷贝并覆盖`3ds`文件夹到你的SD卡根目录
+3. 从EmuNAND9压缩包中拷贝并覆盖`3ds`文件夹到你的SD卡根目录
+4. 如果你的SD根目录有`updates`文件夹，删除它
+5. 从9.2.0固件压缩包中拷贝`updates`文件夹到你的SD卡根目录
+6. 弹出你的SD卡，并把它插回你的3DS
+7. 启动到HBL（如果你按照本教程前面的部分进行了，你可以在启动时按下十字下键来进入HBL）
+**如果你使用supermysterychunkhax（精灵宝可梦超级不可思议的迷宫）或smashbroshax（任天堂明星大乱斗）作为你的HBL进入方式，你需要先打开任意一个自制程序（如menuhax_manager），然后退回HBL（这会修复内存信息）。否则svchax将不能正确初始化。**
+8. 打开PlaiSysUpdater
+9. 如果你没有看到按键提示，长按电源键关机，然后再试一次（可能要试很多次）
+10. 如果你看见了按键提示，继续操作
+11. 按Y键降级到9.2.0
+12. 等待，即使看起来卡住了（屏幕显示完全不变）也不要触碰任何东西
+13. 如果卡住差不多有30秒，可以关机再试一次。
+14. 如果在安装开始前出现错误信息，长按电源键关机，然后再试一次（可能要试很多次）
+15. 如果你在安装中途出现错误，参见本节一开始对“部分降级”的说明。
+16. 如果你卡在"Rebooting in 10 seconds"这一行超过10秒钟，可以通过长按电源键关机
+17. 如果在降级后出现黑屏，参见[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting#ts_sys_down)
+18. 启动系统成功后，修改一下主题，再改回来，使原来的menuhax失效
+19. 重新利用browserhax安装menuhax（只要按menuhax_manager里面的install即可，无需再次配置）
+20. 检查系统设置，你现在的版本应该是9.2.0
+21. 从你的进入点（如menuhax）进入HBL
+22. 打开EmuNAND9 **（可能需要多试几次）**
+23. 选择EmuNAND Manager Options，然后将SysNAND备份到`sysNAND.bin`
+24. 在主菜单按下Select键以弹出你的SD卡
+25. 把你的SD卡插入电脑，将`sysNAND.bin`文件拷贝到一个安全的位置，并在不同的地方多做几个备份。这个文件是你今后机器变砖时的救命稻草**（你的备份文件的大小必须和[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面里显示的相吻合，否则你得删掉它，重新再做一份！）**
+26. 拷贝完之后你可以将`sysNAND.bin`从你的SD卡中删除
+27. 将SD卡插回你的3DS，然后按下Start键重启
