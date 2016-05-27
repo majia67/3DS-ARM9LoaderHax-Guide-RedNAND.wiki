@@ -32,28 +32,28 @@ Browserhax和menuhax在10.6.0版本被修复，以后都不会可用。
 
 之后我们安装menuhax（一个自制的漏洞主题）以便在开机时通过按下 十字键下 来运行`boot.3dsx`（此处即HBL）。
 
-#### What you need
+#### 准备工作
 
-+ The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
-+ An internet connection setup on your 3DS
++ 自制程序[新手包](http://smealum.github.io/ninjhax2/starter.zip)
++ 3DS已设置好Internet连接
 
-#### Instructions
+#### 步骤
 
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card, then put the SD card back into your 3DS
-2. Open the theme menu, change your theme to any other theme, then switch back. This will initialize the theme data and is required
-3. Launch the Settings application
-4. Change the date to `January 1, 2000`
-5. Change the time to `00:00`
-6. Launch the browser, then open the browser settings as fast as possible
-7. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) as fast as possible
-8. Navigate to `http://yls8.mtheall.com/3dsbrowserhax_auto.php` or scan the QR code on your 3DS (if you get a slider, zoom all the way in on it, then tap the very right edge of it; this can take quite a few tries)    
+1. 将`starter.zip`压缩包中的`starter`文件夹拷贝到你SD卡的根目录，并将SD卡插回你的3DS
+2. 打开主题菜单，将你的主题更换到任意一个其它主题，然后再改回来。这将初始化需要用到的主题数据
+3. 打开`设置`程序
+4. 将日期改到`January 1, 2000`（2000年1月1日）
+5. 将时间改到`00:00`
+6. 运行浏览器，以最快的速度开启`浏览器设置`
+7. 以最快的速度将右边滑块移到最下方，并点击Initialize Savedata（初始化缓存）（也可能叫Clear All Save Data，清除所有缓存）
+8. 访问`http://yls8.mtheall.com/3dsbrowserhax_auto.php`或者用你的3DS扫描二维码（如果你看到一个滑块，在它上面不断放大，然后点击它的右边缘。这可能需要多次尝试）    
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
-9. Your console should load the homebrew menu
-10. Open the menuhax_manager application
-11. Press A to install, it may show some errors but that's fine as long as it shows "Success" towards the end
-12. Go back to the main menuhax_manager menu, then select "Configure/check haxx trigger..."
-13. Press A to continue, then select "Type1"
-14. Hold down on the D-Pad, then tap the touch screen; this is the recommended button to use for launching menuhax in this guide because it does not interfere with any other functions of tools we will be using
-15. Go back to the main menuhax_manager menu, then press B, followed by Start to exit back into the Homebrew Launcher
-16. Use the Start button to reboot
-17. You can now hold D-Pad down while the system is booting to launch the Homebrew Launcher
+9. 你的3DS应该开始加载HBL了
+10. 打开 menuhax_manager 应用
+11. 按A键开始安装，可能会有一些错误信息，不过只要最后出现了"Success"就没有问题。
+12. 返回 menuhax_manager 主菜单，然后选择"Configure/check haxx trigger..."
+13. 按A键继续，然后选择"Type1"
+14. 按住十字下键 ，然后点击触摸屏；这是推荐的运行 menuhax 的按键，因为不会和接下来教程用到的任何软件或功能相冲突
+15. 返回menuhax_manager主菜单，然后按B键，接着按Start键退回到HBL。
+16. 按下Start键以便重启系统
+17. 现在你可以在系统启动时通过按十字下键来进入HBL。
