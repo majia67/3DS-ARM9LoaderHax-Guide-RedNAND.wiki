@@ -1,38 +1,38 @@
-### [READ THIS](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+### [先读这个（issue原文，下面是翻译）](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-**All** variations of sysUpdater, *not* just PlaiSysUpdater, has a *very* small chance of causing a "soft brick" once the downgrade is complete and the device reboots. This will cause the system to boot directly to the [Nintendo error screen](https://www.3dbrew.org/wiki/ErrDisp) instructing users to power off the device.
+**任何** sysUpdater的变种，*不单单* 是PlaiSysUpdater，都有*非常* 小的概率在降级完成并重启时造成"软变砖"。这会造成系统直接启动到 [Nintendo error screen](https://www.3dbrew.org/wiki/ErrDisp)并引导用户关闭机器。
 
-The reason for this is unknown, but can be prevented by performing a system format *before* downgrading. It seems to happen very often on systems with ambassador status or who have DSiWare installed.
+目前造成这种情况的原因还未知，但可以通过在降级*之前*格式化系统来避免。这个问题似乎在具有ambassador状态或者装了DSiWare的系统上特别容易发生。
 
-Once this error happens, it can *only* be fixed by using safe mode (A + R + L + Up on the D-Pad) to update to the latest system version. 
+如果该错误发生，*只能* 使用安全模式（A + R + L + 十字上键）升级到最新版本的系统来修复。
 
-As of the time this is written, the latest version (11.0.0) has completely blocked all software downgrading, and if someone encounters this error they will be locked out of any further downgrading unless they use a [hardmod exploit](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade).
+目前最新版本的系统（11.0.0）已经完全屏蔽了软降级。如果遇到这个错误并升级到了最新的系统版本，就只能使用[硬降级](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade)来降低系统版本。
 
 ---
 
-*If you encounter this error and cannot use recovery mode, you can edit the connection settings as long as the 3DS completely fails to connect to any access point (such as if the point being out of range).*
+*如果你遇到了这个错误并且无法使用恢复模式，只要你的3DS完全丢失了与任何接入点的连接（如接入点超出了范围），你就可以修改连接设置。*
 
-This version of PlaiSysUpdater (which is compatible with >9.2.0 systems) uses an unstable exploit, and because of this it may take many tries just to load the button prompts.
+目前版本的PlaiSysUpdater（适用于9.2.0以上版本的系统）使用了一个不稳定的漏洞，所以可能光正确加载按键提示就要试很多次。
 
-If PlaiSysUpdater crashes at any point during the downgrade (which can happen occasionally), you can power off the system by holding the power button. You will be left with what's called a "partial downgrade" or "partial", which is recoverable.
+如果PlaiSysUpdater在降级过程中奔溃了（这时不时会发生），你可以通过长按电源键关机。你的系统将会是“部分降级的”，这可以恢复。
 
-Although a partially downgraded system may show 9.2.0 as the system version, you are not done. You must restart from the beginning and downgrade a second time to install any files that were not installed. Browserhax will work for partial downgrades as long as you are using the recommended version of PlaiSysUpdater.
+尽管一个部分降级的系统可能会在系统版本里面显示9.2.0，但这是不够的。你必须从头开始再次降级，以便安装之前没有成功安装的文件。只要你使用推荐版本的PlaiSysUpdater，browserhax就会一直可用。
 
-**You MUST downgrade with the correct pack for your console/region or you will BRICK.**
+**你必须使用对应于你设备/区域的降级包，否则会变砖。**
 
-**If you are on version 11.0.0, you MUST have used a hardmod downgrade to successfully complete this part.**
+**如果你的系统版本是11.0.0，你必须使用硬降级来成功完成这个部分。**
 
-#### Overview of steps
+#### 步骤一览
 
-The 3DS has two different embedded processors, the arm9 and arm11. The arm11 processor is what runs all game and user intractable applications, while the arm9 handles the main security features such as managing cryptographic keys and verifying signatures.
+3DS有两个内置的处理器，arm9和arm11。arm11处理器负责运行所有的游戏和用户难以处理的应用，而arm9处理器负责主要的安全特性，像管理秘钥和验证签名。
 
-In getting access to the Homebrew Launcher, we have successfully breached the outer layer of [the 3DS's security system](https://smealum.github.io/3ds/32c3/#/19), the arm11 userland. This means that we can now operate with the same privileges as any other regular game or application. Let's take it further.
+通过进入HBL，我们已经成功突破了[3DS安全系统](https://smealum.github.io/3ds/32c3/#/19)的外围，即arm11用户界面。这意味着我们现在拥有其它任何常规游戏或者应用程序的权限。我们想更进一步。
 
-The last arm9 kernel exploit that works without extra install steps or hardware was patched with the release of 9.3.0, meaning that in order for us to gain the highest levels of access, which enable arm9loaderhax's installation, we must downgrade to a version below 9.3.0.
+最后一个无需额外安装步骤和硬件设备才能利用的arm9内核漏洞已在9.3.0版本中被修复，这意味着为了使我们获得最高权限以启用arm9loaderhax，我们必须降级到一个9.3.0以下的版本。
 
-In this case, we take advantage of an arm11 kernel exploit, nicknamed ["svchax"](https://github.com/aliaspider/svchax), to gain the ability to install and uninstall system titles, which are components of the OS. This allows us to uninstall current system title versions and replace them with older ones to reopen previously fixed exploits, such as the <9.2.0 arm9 kernel exploit.
+在这种情况下，我们利用一个arm11内核漏洞，昵称叫["svchax"](https://github.com/aliaspider/svchax)，以获取安装和卸载系统组件的权限。这会使我们能够卸载目前的系统组件并用旧版本的系统组件代替，以重新解开之前被修复的漏洞，如9.2.0及以下版本的arm9内核漏洞。
 
-For a more detailed explanation of the 3DS's security, see [this](http://yifan.lu/2016/04/06/the-3ds-cryptosystem/) blog post by [yifanlu](https://github.com/yifanlu/).
+有关3DS安全系统的更多介绍，参见[yifanlu](https://github.com/yifanlu/)的[博客](http://yifan.lu/2016/04/06/the-3ds-cryptosystem/)。
 
 #### What you need
 
