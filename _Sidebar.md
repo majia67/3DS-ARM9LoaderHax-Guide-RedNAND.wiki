@@ -15,7 +15,7 @@
 [第四部分 - 获取OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    
 [第五部分 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
 
-[升级至系统版本9.2.0](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
+[升级至9.2.0](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
 [区域变更](https://github.com/Plailect/Guide/wiki/Region-Changing)      
 [硬降级](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)
 
