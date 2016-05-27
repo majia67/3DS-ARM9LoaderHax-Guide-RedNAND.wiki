@@ -1,4 +1,4 @@
-### [先读这个（issue原文，下面是翻译）](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+### [开始前必读（翻译见下）](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
 **任何** sysUpdater的变种，*不单单* 是PlaiSysUpdater，都有*非常* 小的概率在降级完成并重启时造成"软变砖"。这会造成系统直接启动到 [Nintendo error screen](https://www.3dbrew.org/wiki/ErrDisp)并引导用户关闭机器。
 
@@ -84,4 +84,4 @@
 24. 在主菜单按下Select键以弹出你的SD卡
 25. 把你的SD卡插入电脑，将`sysNAND.bin`文件拷贝到一个安全的位置，并在不同的地方多做几个备份。这个文件是你今后机器变砖时的救命稻草**（你的备份文件的大小必须和[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面里显示的相吻合，否则你得删掉它，重新再做一份！）**
 26. 拷贝完之后你可以将`sysNAND.bin`从你的SD卡中删除
-27. 将SD卡插回你的3DS，然后按下Start键重启
+26. 将SD卡插回你的3DS，然后按下Start键重启
