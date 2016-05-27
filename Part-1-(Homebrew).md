@@ -37,7 +37,7 @@ Browserhax和menuhax在10.6.0版本被修复，以后都不会可用。
 + 自制程序[新手包](http://smealum.github.io/ninjhax2/starter.zip)
 + 3DS已设置好Internet连接
 
-#### 步骤
+#### 详细步骤
 
 1. 将`starter.zip`压缩包中的`starter`文件夹拷贝到你SD卡的根目录，并将SD卡插回你的3DS
 2. 打开主题菜单，将你的主题更换到任意一个其它主题，然后再改回来。这将初始化需要用到的主题数据
