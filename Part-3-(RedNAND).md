@@ -1,69 +1,69 @@
 这部分的教程要用到两个你必须熟悉的术语，以便理解当前发生了什么：SysNAND和RedNAND（意为redirected NAND）。SysNAND指的是3DS内部的一个物理芯片中存储的所有系统软件，包括操作系统、启动器等等（安装版游戏的数据、主题和存档都加密保存在SD卡上）。如果你一不小心破坏了你的SysNAND，哪怕只是移除了一个系统组件（system title），都会造成3DS变砖（也就是仅能当砖头使用）。
 
-Because of this, we keep the 9.2.0 SysNAND as it is, but we copy it to a partition on your SD card then redirect to it when any Custom Firmware (CFW) is launched. Using this method, you can unlink theses two NANDs and have a fully exploitable 9.2.0 system that can launch a secondary OS at the latest version which is then patched to allow exploits to work.
+正因为如此，我们保持SysNAND在9.2.0版本不变，但是将它拷贝到你SD卡的一个分区里，并且在自制固件（Custom Firmware，CFW）运行的时候重定向到它。通过这种方式，你可以让两个系统分离（unlink），使用9.2.0系统来引导最新版本的系统，并且这两个系统都已破解。
 
-If your SysNAND is ever broken, you have a bricked system, but if your RedNAND is broken, you will only have bricked the RedNAND which is easy to fix. A SysNAND brick can only be recovered by soldering internal components and writing an existing SysNAND backup from your computer to the internal memory (or by using arm9loaderhax), but RedNAND bricks can be recovered just by using a homebrew application such as EmuNAND9 to restore your RedNAND from backup.
+如果你的SysNAND损坏，那你的3DS就变砖了。但是如果你的RedNAND损坏，你可以很容易地修复它。一个因为SysNAND损坏而变砖的机器只能通过拆解内部元件并写入已有的SysNAND备份到内部存储空间来修复（或者使用arm9loaderhax），但是一个因为RedNAND损坏而变砖的机器只需要运行一个可以还原RedNAND备份的自制程序，如EmuNAND9，就能修复。
 
-RedNAND, since it is completely separate from your SysNAND, can be updated to the latest version, allowing you to play all games on an exploited system.
+因为RedNAND与SysNAND完全分离，所以可以升级到最新版本的系统，使你能够在一个已破解的系统上玩任何游戏。
 
-**Unfortunately, RedNAND has its own set of [drawbacks](https://www.reddit.com/r/3dshacks/comments/49qj9w/arm9loaderhax_if_you_dont_like_sysnand_permahax/d0ud80d), which is why we only take advantage of it for the purpose of safely getting our OTP before setting up arm9loaderhax and CFW SysNAND, which is far superior.**
+**遗憾的是，RedNAND本身也有许多[缺点](https://www.reddit.com/r/3dshacks/comments/49qj9w/arm9loaderhax_if_you_dont_like_sysnand_permahax/d0ud80d)，这就是为什么我们只是利用它来安全地获得OTP，因为arm9loaderhax和CFW SysNAND要好用得多。**
 
-This part of the guide will take you through the process of setting up RedNAND and a CFW on your SD card and device, then through the process of formatting one of the NANDs to unlink them from each other.
+本节将引导你在SD卡和设备上安装RedNAND和CFW，然后格式化其中一个NAND使二者分离。
 
-Note that the terms EmuNAND and RedNAND refer to slightly different implementations of [the same concept](http://3dbrew.org/wiki/NAND_Redirection).
+注意：EmuNAND和RedNAND只不过是对[同一个概念](http://3dbrew.org/wiki/NAND_Redirection)的稍微有些不同的具体实现。
 
-#### Overview of steps
+#### 步骤概览
 
-This section will take you through the steps of setting up a CFW ("Custom Firmware"), specifically Luma3DS by [AuroraWright](https://github.com/AuroraWright/), which can boot a RedNAND partition off the SD card. This requires access to arm9 kernel, and is one of the reasons we downgraded to 9.2.0 earlier.
+本节将引导你安装CFW("Custom Firmware，自制固件")，这里就是指[AuroraWright](https://github.com/AuroraWright/)的Luma3DS。它能从SD卡上引导启动一个RedNAND分区。这需要arm9内核的访问权限。这也是我们在此之前降级到9.2.0的原因之一。
 
-The actual creation of the RedNAND is handled by an application called EmuNAND9 by [d0k3](https://github.com/d0k3/) which formats your SD card to contain a partition on it which houses a copy of your system's internal memory (NAND Chip).
+实际生成RedNAND的过程是通过一个叫EmuNAND9的应用程序实现的，由[d0k3](https://github.com/d0k3/)实现。它会格式化你的SD卡，并创建一个保存了你系统内部存储空间（NAND芯片）资料的分区。
 
-The NAND does *not* contain any of your user content (games, saves, dlc, themes, etc), rather just all system titles, some console unique files, and a "link" to the folder on your SD card which *does* contain all of your user content. This "link" is what is replaced during a system format, causing the 3DS to look in a new folder for content (with a different encryption key so other NANDs can't use it).
+NAND本身*不保存* 任何用户数据（游戏、存档、dlc（downloadable content，可下载内容）、主题，等等），而是保存所有的系统文件和一个指向你SD卡某个文件夹的“链接”，在这个文件夹里*保存* 了用户数据。这个“链接”在进行系统格式化的时候会被替换，使得3DS在一个新的文件夹中寻找用户数据（会使用不同的加密秘钥，使得其它的NAND不能使用里面的数据）。
 
-In this process, we will copy the NAND containing this link to your RedNAND and format the SysNAND then perform a process called "unlinking," which is when you format one NAND to completely separate the NANDs from each other, ensuring they do not try to use the same SD card folder, which can cause many weird side effects.
+我们会将含有这个链接的NAND拷贝到你的RedNAND，然后格式化你的SysNAND来进行一个叫“分离”的过程。这会使两个NAND完全分开，不适用SD卡上的同一个文件夹，否则会造成许多奇怪的问题。
 
-Following this, we update the RedNAND, but not the SysNAND since we still need access to that to perform the arm9 kernel exploit, to the latest version.
+之后，我们将RedNAND而不是SysNAND升级到最新版本，因为我们还需要利用其中的arm9内核漏洞。
 
-#### What you need
+#### 准备工作
 
-* [slot0x11key96.bin](https://mega.nz/#!IgdFVJiK!TTdhiZ25uxoWlciIySVOynTcHCh8Oyp9JQMzu4opPy4) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZzB5dUhtMjlfcnc/view?usp=sharing))
-* [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
-* The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* The latest release of [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
+* [slot0x11key96.bin](https://mega.nz/#!IgdFVJiK!TTdhiZ25uxoWlciIySVOynTcHCh8Oyp9JQMzu4opPy4) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDZzB5dUhtMjlfcnc/view?usp=sharing))
+* [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
+* 最新版的[EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
+* 最新版的[TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
+* 最新版的[Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
 * *New 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
+    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
 * *Old 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
+    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
 
-#### Instructions
+#### 具体步骤
 
-1. Copy both `slot0x11key96.bin` and `slot0x25keyX.bin` to the root of your SD card
-2. Copy the `Luma3DS.dat` file, the `3ds` folder, and the `luma` folder from the Luma3DS zip to the root of your SD card
-3. **Copy `firmware.bin` from the Luma3DS NTR Firmware zip to the `/luma/` folder on your SD card**
-1. Copy and merge the `3ds` folder from the EmuNAND9 zip to the root of your SD card
-2. Copy the `TinyFormat` folder from the TinyFormat zip to the `/3ds/` folder on your SD card
-3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**
-4. Reinsert your SD card into your 3DS, then get into the Homebrew Launcher through the entrypoint of your choice
-5. Open EmuNAND9 **(This can sometimes take a few tries - if you still can't get it to work after quite a few, you can rerun the downgrade to make sure everything worked properly)**
-6. Select the "Complete RedNAND setup" option
-9. Ignore the `starter.bin` prompt and press A to continue
-9. Confirm and wait for it to finish
-8. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
-10. Reinsert your SD card into your 3DS, then press Start to reboot
-11. Get into the Homebrew Launcher through the entrypoint of your choice
-12. Open Luma3DS (this can sometimes black screen, just try again)
-14. Activate "Show current NAND in System Settings"
-15. Press Start to boot RedNAND (you must launch Luma3DS from the Homebrew Launcher every time you want to boot RedNAND)
-13. If you boot into the home menu, you have successfully launched RedNAND
-16. Reboot into SysNAND and get into the Homebrew Launcher through the entrypoint of your choice (menuhax will always launch the Homebrew Launcher from SysNAND)
-17. Open TinyFormat
-18. Press Y to format your SysNAND (Don't worry, everything is still saved on RedNAND)
-19. Go through initial setup without linking your Nintendo Network ID, you want it to remain linked only to RedNAND to prevent issues
-19. Reinstall menuhax on SysNAND as the format will have removed it
-14. Boot RedNAND
-14. Open System Settings
-13. **If you do not see "Emu" in front of the version number, then you are not on RedNAND. DO NOT UPDATE, FIND WHAT WENT WRONG**
-10. Update your **RedNAND** to the latest version using system settings (**Once you exit System Settings / SD Card Management you will be returned to SysNAND, make sure to enter back into RedNAND before updating!**)
-15. As your 3DS is setup right now, you must launch Luma3DS from the Homebrew Launcher every time you want to boot RedNAND; by the end of the guide you will boot into CFW SysNAND by default instead of having to use RedNAND
+1. 将`slot0x11key96.bin`和`slot0x25keyX.bin`拷贝到你的SD卡根目录
+2. 从Luma3DS压缩包中，拷贝`Luma3DS.dat`文件，`3ds`文件夹和`luma`文件夹到你的SD卡根目录
+3. **从Luma3DS NTR Firmware压缩包中拷贝`firmware.bin`到你SD卡上面的`/luma/`文件夹下**
+1. 从EmuNAND9压缩包中拷贝并覆盖`3ds`文件夹到你的SD卡根目录
+2. 从TinyFormat压缩包中拷贝`TinyFormat`文件夹到你SD卡上面的`3ds`文件夹下
+3. **将你SD上的所有文件备份到电脑上。所有的文件在下一步将会被删除**
+4. 将你的SD卡重新插回你的3DS，使用你的进入方式进入HBL
+5. 打开EmuNAND9 **(这可能需要多试几次。如果你试了很多很多次还是不行，你可以重新进行一次降级，确保之前的步骤均正确)**
+6. 选择"Complete RedNAND setup"选项
+9. 忽略`starter.bin`的提示，按A键继续
+9. 确认并等待完成
+8. 在主菜单按下Select键，弹出你的SD卡
+9. 将你的SD卡插入电脑，把之前备份的文件都拷贝回去
+10. 重新插回你的SD卡，然后按Start键重启
+11. 使用你的进入方式进入HBL
+12. 打开Luma3DS（有时会黑屏，再多试几次）
+14. 激活"Show current NAND in System Settings"选项
+15. 按下Start键引导RedNAND（每次你想引导RedNAND你都需要从HBL运行Luma3DS）
+13. 如果你进入了系统主界面，那么你已经成功地运行了RedNAND
+16. 重启进入SysNAND，使用你的进入方式进入HBL（menuhax总是可以从SysNAND启动HBL）
+17. 打开TinyFormat
+18. 按下Y键来格式化你的SysNAND（别担心，所有数据都保存在了RedNAND上）
+19. 完成初始化的步骤，但是不要登入你的Nintendo Network ID（NNID），因为你要让它只与你的RedNAND相连，以防止可能出现的冲突
+19. 重新在SysNAND上安装menuhax，因为格式化会破坏它
+14. 引导到RedNAND
+14. 打开系统设置
+13. **如果你没有在版本号前面看到"Emu"字样，那么你就不在RedNAND里面。不要升级，找找看哪里出了问题**
+10. 将你的**RedNAND**通过系统设置升级到最新版本（**一旦你退出了系统设置/SD卡管理，你就会回到SysNAND，所以在升级前务必确保你是在RedNAND中！**)
+15. 到目前为止，你都必须通过HBL来运行Luma3DS，并进一步引导RedNAND。完成本教程后你将开机后默认引导进入CFW SysNAND，而不是必须使用RedNAND
