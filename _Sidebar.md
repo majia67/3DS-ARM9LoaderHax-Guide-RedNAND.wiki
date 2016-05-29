@@ -9,9 +9,9 @@
 [设备信息](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Device-Info)    
 
 
-[第一部分 - 自制程序](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/第一部分 - 自制程序)    
-[第二部分 - 降级](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/第二部分 - 降级)    
-[第三部分 - 虚拟系统](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/第三部分 - 虚拟系统)    
+[第一部分 - 自制程序](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Part-1-(Homebrew))    
+[第二部分 - 降级](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Part-2-(Downgrading))    
+[第三部分 - 虚拟系统](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Part-3-(RedNAND))    
 [第四部分 - 获取OTP](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Part-4-(Getting-the-OTP))    
 [第五部分 - arm9loaderhax](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Part-5-(arm9loaderhax))     
 
