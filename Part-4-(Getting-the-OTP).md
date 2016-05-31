@@ -1,34 +1,34 @@
-**If you somehow get yourself stuck on 2.1.0, read all information on [this](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) page before attempting anything. It could save you from a brick!**
+**如果你发现你因为某些原因卡在了2.1.0系统，请务必在尝试任何操作前先阅读[此页面](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/3DS-Stuck-(2.1.0-Without-Functional-Browser))。这可以防止你的设备变砖！**
 
-The OTP is a console unique region from which console specific keys seem to be derived, although it is unknown how.
+OTP是设备中一块特殊的区域，从中可以计算出每个设备独一无二的秘钥，尽管我们还不知道是怎么计算出的。
 
-The OTP is a requirement to use arm9loaderhax, which gets you, among other things, 100% boot rate, RedNAND boot speed almost as fast as regular sysNAND (using something like Luma3DS), and very early Arm9 access. In the future, this will allow for running things like Decrypt9 to unbrick yourself without a hardmod and other awesome tools.
+要想使用arm9loaderhax，就必须要用到OTP。它带给你的好处很多，至少你可以获得100%的启动速度，使你启动RedNAND像你往常启动sysNAND那样快（通过使用类似于Luma3DS这样的引导程序），并且使你在启动的很早阶段就获得Arm9的访问权限。将来这将可以使你能运行像Decrypt9这样的软件来回复变砖的设备，而不是通过拆机硬刷或者其它可怕的工具。
 
-Since version 3.0, the OTP is locked out early in sysNAND boot. There is a New 3DS only exploit that works on 9.6, but it requires extra hardware. The solution we are using is to downgrade RedNAND (to ensure we don't partial downgrade) to 2.1, then flash RedNAND to sysNAND to get the OTP.
+从系统版本3.0开始，OTP就在sysNAND启动的很早阶段被锁定了。有一个新3DS专属的破解，能在9.6版本的系统上使用，但是需要用到额外的硬件设施。我们的解决办法是通过降级RedNAND（以确保我们没有部分降级）到2.1系统，然后将RedNAND刷入sysNAND以获取OTP。
 
-If you have an existing EmuNAND, you can follow this part without switching to RedNAND by following all RedNAND steps as if they said EmuNAND.
+如果你已经有一个做好了的EmuNAND，你可以直接按照本节的步骤执行，把所有提到RedNAND的部分都看成是EmuNAND，而不用切换到RedNAND。
 
-More info [here](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](https://3dbrew.org/wiki/OTP_Registers).
+想了解更多信息，请参加[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/OTP-Info)和[这里](https://3dbrew.org/wiki/OTP_Registers).
 
-**Your RedNAND SecureInfo_A MUST be the same as your SysNAND SecureInfo_A or you will BRICK. If you have changed your RedNAND region or otherwise modified SecureInfo_A in any way, you MUST create a NEW RedNAND or you will BRICK.**
+**你的RedNAND的SecureInfo_A必须和你的SysNAND的SecureInfo_A一致，否则你的设备将变砖。如果你曾经改过你的RedNAND的区域，或者以任何方式修改过SecureInfo_A，你必须重做一个RedNAND，否则你的设备将变砖。**
 
-**You MUST downgrade with the correct pack for your console region or you will BRICK.**
+**你必须用和你的设备区域相符的降级包来降级，否则你的设备将变砖。**
 
-*If you are using ReiNand, you MUST be using the latest version (v4.1 or above) or you will be unable to downgrade NATIVE_FIRM on EmuNAND/RedNAND and PlaiSysUpdater will fail 100% of the time.*
+*如果你在使用ReiNAND，你必须使用最新版（v4.1及以上），否则你将无法降级EmuNAND/RedNAND上的NATIVE_FIRM，并且PlaiSysUpdater将100%降级失败。*
 
-**If you are using Luma3DS and DID NOT follow Part 3, you should copy the appropriate `firmware.bin` from Part 3 to the `/luma/` folder on your SD card, otherwise the downgrade will fail.**
+**如果你使用Luma3DS，但是没有按照第3部分做过，你需要将第三部分中适合你设备的`firmware.bin`文件拷贝到SD卡上`/luma/`文件夹下，否则降级会失败。**
 
-#### Overview of steps
+#### 步骤概览
 
-In this section, we will be downgrading to 2.1.0 in order to take advantage of an oversight in 2.1.0 for the purpose of extracting the [OTP](https://github.com/Plailect/Guide/wiki/OTP-Info) unique to your console. This OTP file is required to install arm9loaderhax, and **cannot** be shared with other consoles.
+在本节中，我们将降级到2.1.0系统版本，以便利用2.1.0中的一个漏洞来提取你设备独一无二的[OTP](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/OTP-Info)。这个OTP文件将被用来安装arm9loaderhax，并且**不能**和其它设备共享。
 
-This is accomplished by making backups of both RedNAND and SysNAND, then preparing them for downgrading. We prepare for downgrading by putting all files for various needed applications on the SD card (including injecting FBI, which is an installer for applications in CIA format), then formatting the RedNAND.
+为了实现这一点，我们需要先备份RedNAND和SysNAND，并使它们为降级做好准备。方法是将各种需要用到的应用程序放置到你的SD卡上（包括注入FBI，一个CIA格式文件的安装器），然后格式化RedNAND。
 
-We use the RedNAND for the actual downgrade procedure, rather than SysNAND, because if something installs improperly or goes wrong then you are left with a broken RedNAND (which can be easily restored from SysNAND) rather than being left with a broken SysNAND which would be a brick (nonfunctional console).
+我们使用RedNAND，而不是SysNAND，来进行实际的降级操作。这是因为如果降级失败或者出了什么差错，你只是损坏了你的RedNAND（可以通过SysNAND轻松恢复），而不是损坏了你的SYSNAND从而导致设备变砖（也就是没什么用的设备）。
 
-Before downgrading the RedNAND, we first format it twice (after making a backup). The formatting itself is done to avoid any conflicts with installed user titles and further increase the safety of the process.
+在降级RedNAND之前，我们先格式化它两次（在创建了备份之后）。格式化可以避免与已经安装的用户软件造成任何冲突，进一步提升整个过程的安全性。
 
-The reason we format twice, rather than just once, is because RedNAND and SysNAND are determined to be linked if they have both been formatted the same number of times.
+我们格式化两次而不是一次的原因，是因为决定RedNAND和SysNAND是否相链接的因素是它们是否被格式化了相同的次数。
 
 In the case of most users, since you formatted SysNAND in Part 3, formatting the RedNAND will bring the format count for each NAND up to 1 format which will relink them and cause them to read from the same SD card folders. In our testing, linked NANDs exhibited weird behaviors during the 2.1.0 downgrade process, and because of this we format RedNAND a second time to unlink them again.
 
