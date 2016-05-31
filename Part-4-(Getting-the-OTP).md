@@ -8,7 +8,7 @@ OTP是设备中一块特殊的区域，从中可以计算出每个设备独一�
 
 如果你已经有一个做好了的EmuNAND，你可以直接按照本节的步骤执行，把所有提到RedNAND的部分都看成是EmuNAND，而不用切换到RedNAND。
 
-想了解更多信息，请参加[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/OTP-Info)和[这里](https://3dbrew.org/wiki/OTP_Registers).
+想了解更多信息，请参见[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/OTP-Info)和[这里](https://3dbrew.org/wiki/OTP_Registers).
 
 **你的RedNAND的SecureInfo_A必须和你的SysNAND的SecureInfo_A一致，否则你的设备将变砖。如果你曾经改过你的RedNAND的区域，或者以任何方式修改过SecureInfo_A，你必须重做一个RedNAND，否则你的设备将变砖。**
 
@@ -30,71 +30,70 @@ OTP是设备中一块特殊的区域，从中可以计算出每个设备独一�
 
 我们格式化两次而不是一次的原因，是因为决定RedNAND和SysNAND是否相链接的因素是它们是否被格式化了相同的次数。
 
-In the case of most users, since you formatted SysNAND in Part 3, formatting the RedNAND will bring the format count for each NAND up to 1 format which will relink them and cause them to read from the same SD card folders. In our testing, linked NANDs exhibited weird behaviors during the 2.1.0 downgrade process, and because of this we format RedNAND a second time to unlink them again.
+对于大多数用户的情况来说，因为你在第三部分格式化了你的SysNAND，格式化RedNAND一次将会使这两个NAND的格式化计数都为1，并将它们重新链接起来，读取SD卡上的同一个目录。在我们的测试中，相链接的NAND在降级2.1.0的过程中会出现诡异的问题，因此我们需要将RedNAND再格式化一次，使他们重新解开链接。
 
-Once prepared, the RedNAND is then downgraded to the Old 3DS 2.1.0 firmware. We then use OTPHelper, a handy tool once again created by [d0k3](https://github.com/d0k3/), to do the rest of the 2.1.0 setup by running its One Click Setup.
+做完这些准备工作之后，我们将RedNAND降级到老3DS的2.1.0固件。然后我们使用[d0k3](https://github.com/d0k3/)制作的一个非常好用的工具叫OTPHelper来进行接下来的工作，运行它的One Click Setup（一键安装）功能。
 
-This setup first checks to see if the console is a New 3DS, and if it finds one it applies some unbricking steps (swapping a NAND header and fixing encryption types) to allow the New 3DS to run an Old 3DS only firmware (since New 3DS shipped with the firmware 8.1.0).
+OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用一些防止变砖的操作（置换一个NAND头文件，并修复加密类型）以便让新3DS也能运行老3DS的固件（因为新3DS出厂的时候就是8.1.0版本以上的固件了）。
 
-After this New 3DS check, it then (on all consoles) verifies application hashes in RedNAND to ensure the 2.1.0 downgrade successfully completed before copying our RedNAND to SysNAND. It then does some final checks to ensure everything completed successfully, then allows you to reboot.
+做完这步检查之后，OTPHelper会（在所有类型的设备上）验证RedNAND中应用程序的哈希值，确保在将RedNAND拷贝到SysNAND之前已成功到降级2.1.0。完成拷贝后，它会做一些最终检查以确保一切进展顺利，并重启系统。
 
-Upon booting 2.1.0, we use a browser-based arm9 kernel exploit (["2xrsa"](https://github.com/b1l1s/2xrsa) by [Bilis](https://github.com/b1l1s)) to boot OTPHelper and dump the console unique OTP before restoring our SysNAND from backup to go back to 9.2.0.
+启动到2.1.0系统后，我们使用一个基于浏览器的arm9内核漏洞（["2xrsa"](https://github.com/b1l1s/2xrsa) by [Bilis](https://github.com/b1l1s)）来启动OTPHelper，并导出你设备独一无二的OTP文件。之后恢复你的SysNAND备份，回到9.2.0系统。
 
-#### What you need
+#### 你需要
 
-* A working RedNAND and CFW (you should have gotten this with Part 3)
-* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* The latest release of [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases/)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The 2.1.0 firmware zip file for your device and region:
- +    [New 3DS / Old 3DS or 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
- +    [New 3DS / Old 3DS or 2DS 2.1.0 - JAP](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
- +    [New 3DS / Old 3DS or 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
+* 一个能正常工作的RedNAND和自制系统（你应该在第三部分完成后得到这些）
+* 最新版的[Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
+* 最新版的[PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* 最新版的[TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
+* 最新版的[OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
+* 最新版的[FBI](https://github.com/Steveice10/FBI/releases/)
+* 最新版的[Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* 适合你的设备和区域的2.1.0固件压缩包：
+ +    [新3DS / 老3DS或2DS 2.1.0 - 欧版](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
+ +    [新3DS / 老3DS或2DS 2.1.0 - 日版](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
+ +    [新3DS / 老3DS或2DS 2.1.0 - 美版](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
-#### Instructions
+#### 详细步骤
 
-##### Section I - Prep Work
+##### 第一节 - 准备工作
 
-1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (do steps 10 - 18 then install the [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA) (just in case something goes wrong unexpectedly)**
-1. Copy both the `OTPHelper` folder from the OTPHelper zip and the `Decrypt9WIP` folder from the Decrypt9 zip to the `/3ds/` folder on your SD card
-2. Copy `PlaiSysUpdater.cia` from the PlaiSysUpdater zip, `TinyFormat.cia` from the TinyFormat zip, and `arm11.bin` and `arm9.bin` from the OTPHelper zip to the root of your SD card
-18. Reinsert your SD card into your 3DS, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching Luma3DS from the HomeBrew Launcher)
-11. **MAKE SURE YOU ARE IN RedNAND (IF YOU FOLLOWED PART 3, MAKE SURE THAT YOU SEE "EMU" IN FRONT OF THE VERSION NUMBER)**
-10. Update your **RedNAND** to the latest version using system settings if it is not already (**DO NOT ENTER SD CARD MANAGEMENT OR EXIT SYSTEM SETTINGS AS THIS WILL REBOOT YOU INTO SYSNAND**)		
-12. Reboot into SysNAND
-3. **Make sure your WiFi is on (it has not been disabled from the SysNAND home menu settings), you can only toggle it by pulling the battery which resets it to be on**
-2. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-11. Open Decrypt9 **(This can sometimes take a few tries)**, then go to "EmuNAND Options", then select the "Health & Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
-12. Press Select to eject your SD card, then put it in your computer
-13. Extract Universal Inject Generator, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
-14. Double click `go.bat` *(or  execute `go.sh`with Terminal on Linux / Mac)*
-15. Copy `FBI_inject_with_banner.app` to the root of your SD card and reinsert your SD card into your 3DS
-16. Press B on Decrypt9, then go to "EmuNAND Options" and select the "Health & Safety Inject" option
-17. Press down once to select `FBI_inject_with_banner.app`, then press A and confirm to inject
-18. Go to the main menu, then press Start to reboot
-19. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-20. Open OTPHelper (this can take a few tries in some situations)
-21. Go to "NAND Backup & Restore"
-19. Backup EmuNAND to `emuNAND_original.bin` **(you can use Up and Down / Left and Right to change the name)**
-29. Backup SysNAND to `sysNAND_original.bin`
-7. Press Select on the main menu to eject your SD card
-8. Put your SD card in your computer, then copy over `sysNAND_original.bin` and `emuNAND_original.bin` to a safe folder on your computer, you will need them later **(Your backups should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if they do not, you should delete them and make new ones!)**
-9. Delete `emuNAND_original.bin` from your SD card
-9. If you have a small SD card and require space, also delete `sysNAND_original.bin` from your SD card
-18. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching Luma3DS from the HomeBrew Launcher)
-19. Launch the Health and Safety Application (which is now FBI) on RedNAND
-20. Navigate to `TinyFormat.cia` and press A to install
-21. Press home to exit FBI, then launch TinyFormat using the home menu icon
-7. Press Y to format **RedNAND**
-8. Reboot back into RedNAND and complete initial setup *without* signing into your Nintendo Network ID
-9. **Repeat steps 29 through 33, this is not optional (in other words, you must TinyFormat your RedNAND twice - if you do not, your device may brick when you downgrade)**
-10. Remove any TWL modifications done to the device or PlaiSysUpdater will throw an error      
-(if you have no idea what this is, don't worry about it; most users will not need to do this)
-19. Launch the Health and Safety Application (which is now FBI)
-20. Navigate to `PlaiSysUpdater.cia` and press A to install
+1. **现在最好使用一个[存档管理器](https://github.com/meladroit/svdt/releases)来备份所有你认为很重要的备份（做完第10 - 18步然后安装[HBL启动器](https://github.com/yellows8/hblauncher_loader/releases) CIA)（为了防止意外发生）**
+1. 将OTPHelper压缩包中的`OTPHelper`文件夹和Decrypt9压缩包中的`Decrypt9WIP`文件夹拷贝到你SD卡的`/3ds/`目录下
+2. 将PlaiSysUpdater压缩包中的`PlaiSysUpdater.cia`、TinyFormat压缩包中的`TinyFormat.cia`和OTPHelper压缩包中的`arm11.bin`和`arm9.bin`拷贝到你的SD卡根目录
+18. 将你的SD卡插回你的3DS，并使用任何自制系统启动到RedNAND（如果你是参照本教程第3部分做的，你可以从HBL中运行Luma3DS来启动）
+11. **确保你是在RedNAND（如果你是参照本教程第3部分做的，确保你的系统版本号前面有“EMU”字样）**
+10. 将你的**RedNAND**升级到最新版本的系统（**不要进入SD卡管理或者退出系统设置，这样会使你启动到SysNAND**）
+12. 重启并进入SysNAND
+3. **确保你的Wifi是打开的（没有在SysNAND的桌面菜单设置中被禁用），否则你只能通过拔电池来把Wifi开关重置为开**
+2. 在SysNAND上通过你所选的进入点进入HBL
+11. 打开Decrypt9**（有时会需要多试几次）**，然后进入"EmuNAND Options"（EmuNAND选项），选择"Health & Safety Dump"选项来导出Health & Safety（健康与安全）应用到`hs.app`文件**（你可以使用十字上、下/左、右键来改变文件名）**
+12. 按下Select键弹出你的SD卡，然后插入到你的电脑上
+13. 解压Universal Inject Generator，然后将SD卡上的`hs.app`和FBI压缩包中的`FBI.cia`拷贝到`input`文件夹下
+14. 双击`go.bat`*（Linux / Mac用户从Terminal（终端）执行`go.sh`）*
+15. 将`FBI_inject_with_banner.app`拷贝到你的SD卡根目录，然后将SD卡重新插回3DS
+16. 在Decrypt9上按下B键，然后进入"EmuNAND Options"，选择"Health & Safety Inject"选项
+17. 按下键一次，选择`FBI_inject_with_banner.app`，然后按下A键确认注入
+18. 回到主菜单，然后按下Start键重启
+19. 在SysNAND上通过你所选的进入点进入HBL
+20. 打开OTPHelper（有时会需要多试几次）
+21. 选择"NAND Backup & Restore"
+19. 将EmuNAND备份到`emuNAND_original.bin`**（你可以使用十字上、下/左、右键来改变文件名）**
+29. 将SysNAND备份到`sysNAND_original.bin`
+7. 在主菜单按下Select键弹出SD卡
+8. 将SD卡插入电脑，拷贝`sysNAND_original.bin`和`emuNAND_original.bin`到一个安全的地方，因为你之后会需要用到它们**（你的备份文件必须与[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
+9. 将SD卡上的`emuNAND_original.bin`文件删掉
+9. 如果你的SD卡比较小，需要额外的空间，将SD卡上的`sysNAND_original.bin`文件也删掉
+18. 将你的SD卡插回3DS，同时按下Start和右键以重启，并使用任何自制系统启动到RedNAND（如果你是参照本教程第3部分做的，你可以从HBL中运行Luma3DS来启动）
+19. 在RedNAND上运行Health and Safety应用（现在是FBI）
+20. 移动光标到`TinyFormat.cia`，然后按A键安装
+21. 按下home键退出FBI，然后点击运行主界面上的TinyFormat图标
+7. 按下Y键格式化**RedNAND**
+8. 重启进入RedNAND，完成初始化过程，但*不要*登陆你的Nintendo Network ID（任天堂网络ID，NNID）
+9. **重复第29 - 33步，不能跳过（换句话说，你要用TinyFormat格式化你的RedNAND两次，否则你的设备有可能在降级的时候变砖）**
+10. 移除对设备进行过的任何TWL修改，否则PlaiSysUpdater会出错（如果你不知道这是在干嘛，别担心，因为大多数用户都不会做这个修改）
+19. 运行Health and Safety应用（现在是FBI）
+20. 移动光标到`PlaiSysUpdater.cia`，然后按A键安装
 
 ##### Section II - Downgrading
 26. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
