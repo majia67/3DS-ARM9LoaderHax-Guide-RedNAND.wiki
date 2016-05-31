@@ -2,8 +2,9 @@
 ## 本教程尽量保证及时和英文原版同步更新，但是以英文教程为准！刷机有风险，风险需自负！
 
 [AGE (a9lh guide enhancement，一个查看本教程的浏览器辅助工具)](http://bob.me.tz/age/)
-[Click here to visit the original English version of this tutorial (written by Plailect]
-(https://github.com/Plailect/Guide/wiki)
+
+[Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)
+
 [Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
 [Para visitar este tutorial en Español, pulsa aquí (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
 [Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)    
@@ -32,20 +33,21 @@
 
 C、K和T区的机器可以暂时切换到U、E或J区，不过这超出了本教程的范围。
 
-#### 致谢部分
+#### 版权信息
 本教程由Plailect原创，依赖在[#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey)上优化的流程和开发的软件。没有他们本教程不会存在。请参加“致谢”部分查看完整名单。
 
-有关翻译：
 我（majia67）发起做了翻译，并且我将负责主教程部分全部文字的翻译及定期更新工作。欢迎各位同行参与翻译和更新，并且本wiki目前开放编辑。请遵守Wiki开放编辑的规则，在进行修改之前严格核对原英文教程后再做必要的改动。
 
-有关转载：
-本教程本着共享和帮助他人、降低知识获取难度的原则，允许自由转载，但是必须：
+在此特别感谢以下同僚的帮助：
+* [MelonGx](https://github.com/MelonGx)
 
-*　不修改本教程的任何内容
-*  在文末附上本致谢部分及“致谢”一节中的全部内容
-*  附上本教程的网址：https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/
+本教程本着共享和帮助他人、降低知识获取难度的原则，允许自由转载，但是必须：
+* 不修改本教程的任何内容
+* 在文末附上本致谢部分及“致谢”一节中的全部内容
+* 附上本教程的网址：https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/
 
 否则视为侵权。
+
 
 Sha256Sum | Zip压缩文档
 :---: | :---:
