@@ -61,7 +61,7 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 1. **现在最好使用一个[存档管理器](https://github.com/meladroit/svdt/releases)来备份所有你认为很重要的备份（做完第10 - 18步然后安装[HBL启动器](https://github.com/yellows8/hblauncher_loader/releases) CIA)（为了防止意外发生）**
 1. 将OTPHelper压缩包中的`OTPHelper`文件夹和Decrypt9压缩包中的`Decrypt9WIP`文件夹拷贝到你SD卡的`/3ds/`目录下
 2. 将PlaiSysUpdater压缩包中的`PlaiSysUpdater.cia`、TinyFormat压缩包中的`TinyFormat.cia`和OTPHelper压缩包中的`arm11.bin`和`arm9.bin`拷贝到你的SD卡根目录
-18. 将你的SD卡插回你的3DS，并使用任何自制系统启动到RedNAND（如果你是参照本教程第3部分做的，你可以从HBL中运行Luma3DS来启动）
+18. 将你的SD卡插回你的3DS，并使用任何CFW（自制系统）启动到RedNAND（如果你是参照本教程第3部分做的，你可以从HBL中运行Luma3DS来启动）
 11. **确保你是在RedNAND（如果你是参照本教程第3部分做的，确保你的系统版本号前面有“EMU”字样）**
 10. 将你的**RedNAND**升级到最新版本的系统（**不要进入SD卡管理或者退出系统设置，这样会使你启动到SysNAND**）
 12. 重启并进入SysNAND
@@ -95,27 +95,27 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 19. 运行Health and Safety应用（现在是FBI）
 20. 移动光标到`PlaiSysUpdater.cia`，然后按A键安装
 
-##### Section II - Downgrading
-26. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-27. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
-28. Backup your RedNAND to `emuNAND_formatted.bin`
-29. Press Select on the main menu to eject your SD card
-23. Put your SD card in your computer, then copy over `emuNAND_formatted.bin` to a safe folder on your computer
-24. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
-25. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
-27. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW
-28. Open PlaiSysUpdater **on RedNAND**
-29. Press X to downgrade RedNAND to 2.1.0    
-  + **If you encounter an error in downgrading related to NFIRM, make sure you have read the information just above the "Overview of steps" and done all relevant instructions**
-30. If you encounter an error at any point during the downgrade, restore your RedNAND backup from `emuNAND_formatted.bin` using OTPHelper through the Homebrew Menu on SysNAND. Afterwards, you can retry the downgrade on RedNAND, restoring from backup whenever it fails until it goes through successfully. *This downgrade process can take many many tries in some situations, just keep trying until it works*     
-31. **RedNAND will be bricked by the downgrade on New 3DS (not on Old 3DS), but you will no longer be able to get into it on either since no current CFW can boot a 2.1.0 RedNAND (a black screen when you try to load RedNAND is normal)**
-32. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-33. Open OTPHelper
-33. Select "One Click Setup" and confirm (you do not need to do an extra backup if asked, but you should make sure that you have copied the backup you made earlier to your computer as you **will** need it later). This can take a while.         
-**(If this fails or gives you an error do NOT continue or you may BRICK; you should [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
-35. Cross your fingers
-36. Reboot
-37. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+##### 第二节 - 降级
+26. 重启进入SysNAND，通过你所选的进入点进入HBL
+27. 打开OTPHelper，进入"NAND Backup and Restore"，选择"EmuNAND Backup"选项
+28. 将你的RedNAND备份到`emuNAND_formatted.bin`文件
+29. 退回到软件的主菜单，按下Select键弹出你的SD卡
+23. 将SD卡插入你的电脑，把`emuNAND_formatted.bin`文件拷贝到你电脑上一个安全的位置
+24. 如果你SD卡根目录下有因为上次降级或者升级而留下的`updates`文件夹，将其删除
+25. 将2.1.0固件包中的`updates`文件夹拷贝到你的SD卡根目录
+27. 将SD卡插回你的3DS，同时按下Start和右键重启设备，并使用任何CFW（自制系统）启动到RedNAND
+28. **在RedNAND上**打开PlaiSysUpdater 
+29. 按下X键，将RedNAND降级到2.1.0    
+  + **如果你在降级的过程中遇到与NFIRM（NATIVE_FIRM）相关的错误，确保你已经阅读了“步骤概览”之前的信息，并完成了所有相关步骤）
+30. 如果你在降级过程中遇到任何错误，在SysNAND的HBL上使用OTPHelper从`emuNAND_formatted.bin`中恢复你的RedNAND备份。之后你就可以再次尝试降级RedNAND，出错后再次恢复备份，直到降级成功。*降级过程可能会需要尝试很多很多次，请不断尝试直到它成功*     
+31. **在新3DS上，降级会造成RedNAND变砖（老3DS不会），但是无论何种情况你都启动不了它，因为现有的自制系统都不能启动2.1.0版本的RedNAND （通常引导RedNAND时会出现黑屏）**
+32. 重启进入SysNAND，通过你所选的进入点进入HBL
+33. 打开OTPHelper
+33. 选择"One Click Setup"并确认（如果程序让你再做一次备份，你可以不做，但是你要确保你已经将你之前做的备份拷贝到了电脑上，因为你**之后**会用到它）。这会需要一些时间。
+**（如果这一步失败或者出错了，不要继续，否则你的设备会变砖。你应该阅读[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
+35. 交叉你的手指（英文里就是祈祷好运的意思）
+36. 重启
+37. 如果黑屏，将SD卡移除后启动，当看到主界面后重新插回SD卡。如果还是不行，参加[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting)
 
 ##### Section III - Getting the OTP
 
