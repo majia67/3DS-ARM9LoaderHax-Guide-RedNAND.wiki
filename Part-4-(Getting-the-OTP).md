@@ -115,25 +115,25 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 **（如果这一步失败或者出错了，不要继续，否则你的设备会变砖。你应该阅读[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
 35. 交叉你的手指（英文里就是祈祷好运的意思）
 36. 重启
-37. 如果黑屏，将SD卡移除后启动，当看到主界面后重新插回SD卡。如果还是不行，参加[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting)
+37. 如果黑屏，将SD卡移除后启动，当看到主界面后重新插回SD卡。如果还是不行，参见[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting)
 
-##### Section III - Getting the OTP
+##### 第三节 - 获得OTP
 
-*(On 2DS at 2.1.0, the screen being stretched is normal)*
+*（2DS在2.1.0系统版本下屏幕显示会出现拉伸，这属于正常现象）*
 
-**There have been multiple reports of bricks caused by leaving a 2.1.0 New 3DS in sleep mode for long periods of time. Because of this, you should avoid leaving the device in sleep mode and could complete the remainder of Part IV without delay (this strictly applied to devices left in sleep mode for long periods of time, not devices that are being used).**
+**我们收到多起报告，将2.1.0版本的新3DS留在睡眠模式下很长一段时间会导致变砖。因此你应该避免将设备长时间停留在睡眠模式下，并尽快完成第四部分的剩余步骤（仅针对长时间停留在睡眠模式下的设备，不是指正在使用的设备）**
 
-1. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
-2. OTPHelper will launch, then select the "Dump otp.bin (0x100)" option
-3. Press Select on the main menu to eject your SD card
-4. Put your SD card in your computer, then copy over `otp.bin` to a safe folder on your computer.		
-10. Ensure that `otp.bin` is 256 bytes
-11. Backup `otp.bin` to multiple locations (such as online file storage)
+1. 通过浏览器访问`http://dukesrg.github.io/2xrsa.html?arm11.bin`
+2. OTPHelper将会启动。选择"Dump otp.bin (0x100)"选项
+3. 退回到主菜单，按下Select键弹出你的SD卡
+4. 将SD卡插入你的电脑，拷贝`otp.bin`到你电脑上一个安全的地方		
+10. 确保`otp.bin`文件的大小是256 bytes（字节）
+11. 将`otp.bin`文件备份到多个地方（例如在线文件存储）
 
-##### Section IV - Restoring the System
-2. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
-2. Reinsert your SD card into your 3DS then press B to return to the main menu
-3. Go to "NAND Backup & Restore"
-4. Restore SysNAND from `sysNAND_original.bin`
-5. Cross your fingers
-6. Reboot!
+##### 第四节 - 恢复系统
+2. 将第一节中制作的备份文件`sysNAND_original.bin`拷贝到你的SD卡根目录
+2. 将你的SD卡插回3DS，然后按B键返回到主菜单
+3. 进入"NAND Backup & Restore"（NAND备份与恢复）
+4. 从`sysNAND_original.bin`文件中恢复SysNAND
+5. 交叉你的手指（英文里就是祈祷好运的意思）
+6. 重启！
