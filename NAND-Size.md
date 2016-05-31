@@ -1,28 +1,28 @@
-A valid NAND backup should be one of the following sizes in most situations.
+在大多数情况下，一个正确的NAND备份的文件大小应该是下面列举的其中一个。
 
-Occasionally, you will get a backup with a different size than one of these listed. It is fine for a backup to be larger than expected, just ensure that it is never *smaller* than the sizes listed.
+偶尔你会得到一个和下面列举的文件大小不同的备份。如果备份文件比期望的更大则没什么关系，但要确保不要比下面列举的文件大小要*更小*。
 
-**Your backup should match one of the sizes on this page; if it does not, you should delete it and make a new one!**
+**你的备份应该与下面列举的某个文件大小相一致。否则你应该删掉它，再重新做一个！**
 
-The brand name refers to the manufacturer of the NAND chip in your device, **not** your SD card.
+品牌名指的是你设备上NAND芯片的制造商，**不是**指你SD卡的牌子.
 
-**https://github.com/Plailect/Guide/wiki/FAQ#faq_rednand**
+**https://github.com/majia67/3DS-ARM9LoaderHax-Guide/FAQ#faq_rednand**
 
 ## 2DS:    
 
-    + Toshiba NAND:     
+    + Toshiba（东芝）NAND:     
       988.807.168 bytes = 943 MB    
 
     + Toshiba NAND:    
       1.979.711.488 bytes = 1.84GB    
 
-    + Samsung NAND:    
+    + Samsung（三星）NAND:    
       1.000.341.504 bytes = 954 MB    
 
     + Samsung NAND:    
       1.300.234.240 bytes = 1.21GB    
 
-## Old 3DS:    
+## 老3DS:    
 
     + Toshiba NAND:     
       988.807.168 bytes = 943 MB    
@@ -30,7 +30,7 @@ The brand name refers to the manufacturer of the NAND chip in your device, **not
     + Samsung NAND:    
       1.000.341.504 bytes = 954 MB    
 
-## New 3DS:    
+## 新3DS:    
 
     + Toshiba NAND:    
       1.979.711.488 bytes = 1.84GB    
