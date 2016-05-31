@@ -6,7 +6,7 @@
 
 品牌名指的是你设备上NAND芯片的制造商，**不是**指你SD卡的牌子.
 
-**https://github.com/majia67/3DS-ARM9LoaderHax-Guide/FAQ#faq_rednand**
+**https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/FAQ#faq_rednand**
 
 ## 2DS:    
 
