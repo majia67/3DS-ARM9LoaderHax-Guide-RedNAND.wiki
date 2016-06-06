@@ -18,32 +18,32 @@
 
 当我们利用第四部分中获取到的设备专属OTP安装完payload之后，我们安装一个CFW来利用这个破解。在加载完NAND之后，arm9loaderhax会启动`arm9loaderhax.bin`文件，它可以是任何有效的arm9 payload。你可以随时替换该文件，尽管Luma3DS运行在启动时按下按键来启动对应的arm9 payloads。
 
-In this case, we use Luma3DS by [AuroraWright](https://github.com/AuroraWright/) to boot a patched SysNAND directly, allowing us to completely bypass the need for any kind of RedNAND, vastly simplifying the usage of a hacked 3DS in addition to saving SD card space.
+本教程中，我们使用[AuroraWright](https://github.com/AuroraWright/)提供的Luma3DS来直接启动一个破解过的补丁，使我们能完全避免使用RedNAND，从而极大地简化使用破解的3DS系统的步骤，并节省SD卡的空间。
 
-Once arm9loaderhax is installed and Luma3DS is setup with the correct options, we then backup our SD card and format it using EmuNAND9 to remove the now obsolete RedNAND and reclaim the SD card space it previously used.
+当arm9loaderhax安装好，并且Luma3DS正确配置之后，我们将SD卡上的数据备份，然后用EmuNAND9格式化它来移除RedNAND，恢复之前被它占用的空间。
 
-During this process, we also setup programs such as **FBI** *(installs CIA formatted games and applications)*, **Luma3DS Updater** *(updates our CFW installation easily)*, **Uncart** *(converts physical cartridge games to digital CIA files)*, **Hourglass9** *(allows us to restore NANDs and such before boot to recover from bricks and do many other miscellaneous functions)*, and **EmuNAND9** *(manages RedNAND installations in addition to several miscellaneous features)*.
+在这个过程当中，我们还会安装像**FBI** *（安装CIA格式的游戏和应用）*，**Luma3DS Updater（升级助手）** *（轻松升级我们安装的CFW）*，**Uncart** *（将数字卡带的内容转换为CIA）*，**Hourglass9** *（使我们在启动进入系统前能恢复NAND备份）*和**EmuNAND9** *（管理RedNAND安装，及其它一些有用的功能）*。
 
-#### What you need
+#### 你需要
 
-* [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
-* [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
-* [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
-* The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
-* The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
-* The latest release of [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
-* The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
-* The latest release of [Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
-* The latest release of [Luma3DS Updater](http://3ds.intherack.com/files/lumaupdate_1.2.0.cia)
-* *New 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
-* *Old 3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
+* [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
+* [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
+* [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([镜像](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
+* 最新版的[hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
+* 最新版的[Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
+* 最新版的[Hourglass9](https://github.com/d0k3/Hourglass9/releases)
+* 最新版的[EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
+* 最新版的[SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
+* 最新版的[Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
+* 最新版的[Luma3DS Updater](http://3ds.intherack.com/files/lumaupdate_1.2.0.cia)
+* *新3DS:*
+    + Luma3DS NTR 压缩包[firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing))
+* *老3DS:*
+    + Luma3DS NTR 压缩包[firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing))
 
-#### Instructions
+#### 详细步骤
 
-##### Section I - Preparatory work
+##### 第一节 - 准备工作
 
 2. Delete the `EmuNAND9` folder from the root of your SD card if you have one
 3. Copy the `a9lh` folder from `data_input.zip` to the root of your SD Card
