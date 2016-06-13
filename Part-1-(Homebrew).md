@@ -18,7 +18,7 @@ Browserhax和menuhax在10.6.0版本被修复，以后都不会可用。
 
 如果你的系统版本在10.6.0/10.7.0，你需要使用某个游戏漏洞进入HBL，而不是browserhax或menuhax。当完成降级到9.2.0之后，本教程的剩余部分都不再需要你使用游戏进入HBL。
 
-#### 步骤一览
+#### 步骤概览
 
 本节将指导你下载[smea](https://github.com/smealum)的Homebrew Starter Pack（自制程序新手包），内含运行HBL的必备文件（`boot.3dsx`）及其它一些有用的功能（位于`/3ds/`文件夹下的应用）。
 
@@ -32,14 +32,14 @@ Browserhax和menuhax在10.6.0版本被修复，以后都不会可用。
 
 之后我们安装menuhax（一个自制的漏洞主题）以便在开机时通过按下 十字键下 来运行`boot.3dsx`（此处即HBL）。
 
-#### 准备工作
+#### 你需要
 
 + 自制程序[新手包](http://smealum.github.io/ninjhax2/starter.zip)
 + 3DS已设置好Internet连接
 
 #### 详细步骤
 
-1. 将`starter.zip`压缩包中的`starter`文件夹下的内容拷贝到你SD卡的根目录，并将SD卡插回你的3DS
+1. 将`starter.zip`压缩包中的`starter`文件夹下的所有文件拷贝到你SD卡的根目录，并将SD卡插回你的3DS
 2. 打开主题菜单，将你的主题更换到任意一个其它主题，然后再改回来。这将初始化需要用到的主题数据
 3. 打开`设置`程序
 4. 将日期改到`January 1, 2000`（2000年1月1日）
