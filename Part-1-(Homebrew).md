@@ -41,10 +41,10 @@ Browserhax和menuhax在10.6.0版本被修复，以后都不会可用。
 
 1. 将`starter.zip`压缩包中的`starter`文件夹下的所有文件拷贝到你SD卡的根目录，并将SD卡插回你的3DS
 2. 打开主题菜单，将你的主题更换到任意一个其它主题，然后再改回来。这将初始化需要用到的主题数据
-3. 打开`设置`程序
+3. 打开`Settings`（设置）程序
 4. 将日期改到`January 1, 2000`（2000年1月1日）
 5. 将时间改到`00:00`
-6. 运行浏览器，以最快的速度开启`浏览器设置`
+6. 运行浏览器，以最快的速度开启`browser settings`（浏览器设置）
 7. 以最快的速度将右边滑块移到最下方，并点击Initialize Savedata（初始化缓存）（也可能叫Clear All Save Data，清除所有缓存）
 8. 访问`http://yls8.mtheall.com/3dsbrowserhax_auto.php`或者用你的3DS扫描二维码（如果你看到一个滑块，在它上面不断放大，然后点击它的右边缘。这可能需要多次尝试）    
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
