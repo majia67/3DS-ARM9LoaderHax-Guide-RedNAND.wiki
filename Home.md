@@ -12,8 +12,10 @@
 [Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
 [Para visitar este tutorial en Español, pulsa aquí (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
 [Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)    
-[Para visitar este tutorial em Português Brasileiro, clique aqui (traduzido por Haagenti).](https://github.com/Haagenti/Guide-pt_BR/wiki)    
+[~~Para visitar este tutorial em Português Brasileiro, clique aqui (traduzido por Haagenti).~~](https://github.com/Haagenti/Guide-pt_BR/wiki)    
 [Für den Deutschen Guide klickt hier (Übersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
+
+**横线划掉的翻译版教程已经过时，如果按照其指引操作，将会使你的设备变砖！**
 
 #### 请先阅读完整个教程，然后再开始操作。
 
