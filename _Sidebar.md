@@ -17,8 +17,8 @@
 
 [升级至9.2.0](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/9.2.0-Update)    
 [区域变更](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Region-Changing)      
-[硬降级](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Hardmod-Downgrade/)
-[升级arm9loaderhax](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Updating-arm9loaderhax/)
+[硬降级](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Hardmod-Downgrade/)      
+[升级arm9loaderhax](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Updating-arm9loaderhax/)      
 
 [打赏](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Donations)    
 [致谢](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Credits)    
