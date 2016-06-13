@@ -16,8 +16,6 @@ OTP是设备中一块特殊的区域，从中可以计算出每个设备独一�
 
 *如果你在使用ReiNAND，你必须使用最新版（v4.1及以上），否则你将无法降级EmuNAND/RedNAND上的NATIVE_FIRM，并且PlaiSysUpdater将100%降级失败。*
 
-**如果你使用Luma3DS，但是没有按照第3部分做过，你需要将第三部分中适合你设备的`firmware.bin`文件拷贝到SD卡上`/luma/`文件夹下，否则降级会失败。**
-
 #### 步骤概览
 
 在本节中，我们将降级到2.1.0系统版本，以便利用2.1.0中的一个漏洞来提取你设备独一无二的[OTP](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/OTP-Info)。这个OTP文件将被用来安装arm9loaderhax，并且**不能**和其它设备共享。
@@ -28,7 +26,7 @@ OTP是设备中一块特殊的区域，从中可以计算出每个设备独一�
 
 在降级RedNAND之前，我们先格式化它两次（在创建了备份之后）。格式化可以避免与已经安装的用户软件造成任何冲突，进一步提升整个过程的安全性。
 
-我们格式化两次而不是一次的原因，是因为决定RedNAND和SysNAND是否相链接的因素是它们是否被格式化了相同的次数。
+我们格式化两次而不是一次的原因，是因为决定RedNAND和SysNAND是否相链接的因素是它们是否被格式化了相同的次数（从创建RedNAND开始）。
 
 对于大多数用户的情况来说，因为你在第三部分格式化了你的SysNAND，格式化RedNAND一次将会使这两个NAND的格式化计数都为1，并将它们重新链接起来，读取SD卡上的同一个目录。在我们的测试中，相链接的NAND在降级2.1.0的过程中会出现诡异的问题，因此我们需要将RedNAND再格式化一次，使他们重新解开链接。
 
@@ -43,7 +41,7 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 #### 你需要
 
 * 一个能正常工作的RedNAND和自制系统（你应该在第三部分完成后得到这些）
-* 最新版的[Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
+* 最新版的[Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/)
 * 最新版的[PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
 * 最新版的[TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
 * 最新版的[OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
@@ -81,7 +79,7 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 19. 将EmuNAND备份到`emuNAND_original.bin`**（你可以使用十字上、下/左、右键来改变文件名）**
 29. 将SysNAND备份到`sysNAND_original.bin`
 7. 在主菜单按下Select键弹出SD卡
-8. 将SD卡插入电脑，拷贝`sysNAND_original.bin`和`emuNAND_original.bin`到一个安全的地方，因为你之后会需要用到它们**（你的备份文件必须与[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
+8. 将SD卡插入电脑，拷贝`sysNAND_original.bin`、`emuNAND_original.bin`、`sysNAND_original.bin.sha`和`emuNAND_original.bin.sha`到一个安全的地方，因为你之后会需要用到它们**（你的备份文件必须与[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
 9. 将SD卡上的`emuNAND_original.bin`文件删掉
 9. 如果你的SD卡比较小，需要额外的空间，将SD卡上的`sysNAND_original.bin`文件也删掉
 18. 将你的SD卡插回3DS，同时按下Start和右键以重启，并使用任何自制系统启动到RedNAND（如果你是参照本教程第3部分做的，你可以从HBL中运行Luma3DS来启动）
@@ -100,7 +98,7 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 27. 打开OTPHelper，进入"NAND Backup and Restore"，选择"EmuNAND Backup"选项
 28. 将你的RedNAND备份到`emuNAND_formatted.bin`文件
 29. 退回到软件的主菜单，按下Select键弹出你的SD卡
-23. 将SD卡插入你的电脑，把`emuNAND_formatted.bin`文件拷贝到你电脑上一个安全的位置
+23. 将SD卡插入你的电脑，把`emuNAND_formatted.bin`和`emuNAND_formatted.bin.sha`文件拷贝到你电脑上一个安全的位置
 24. 如果你SD卡根目录下有因为上次降级或者升级而留下的`updates`文件夹，将其删除
 25. 将2.1.0固件包中的`updates`文件夹拷贝到你的SD卡根目录
 27. 将SD卡插回你的3DS，同时按下Start和右键重启设备，并使用任何CFW（自制系统）启动到RedNAND
@@ -108,7 +106,7 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 29. 按下X键，将RedNAND降级到2.1.0    
   + **如果你在降级的过程中遇到与NFIRM（NATIVE_FIRM）相关的错误，确保你已经阅读了“步骤概览”之前的信息，并完成了所有相关步骤）
 30. 如果你在降级过程中遇到任何错误，在SysNAND的HBL上使用OTPHelper从`emuNAND_formatted.bin`中恢复你的RedNAND备份。之后你就可以再次尝试降级RedNAND，出错后再次恢复备份，直到降级成功。*降级过程可能会需要尝试很多很多次，请不断尝试直到它成功*     
-31. **在新3DS上，降级会造成RedNAND变砖（老3DS不会），但是无论何种情况你都启动不了它，因为现有的自制系统都不能启动2.1.0版本的RedNAND （通常引导RedNAND时会出现黑屏）**
+31. **在新3DS上，降级会造成RedNAND变砖（老3DS不会），但是无论何种情况你都启动不了它，因为现有的自制系统都不能启动2.1.0版本的RedNAND （通常这会导致引导RedNAND时出现黑屏）**
 32. 重启进入SysNAND，通过你所选的进入点进入HBL
 33. 打开OTPHelper
 33. 选择"One Click Setup"并确认（如果程序让你再做一次备份，你可以不做，但是你要确保你已经将你之前做的备份拷贝到了电脑上，因为你**之后**会用到它）。这会需要一些时间。
@@ -117,23 +115,6 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 36. 重启
 37. 如果黑屏，将SD卡移除后启动，当看到主界面后重新插回SD卡。如果还是不行，参见[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting)
 
-##### 第三节 - 获得OTP
-
 *（2DS在2.1.0系统版本下屏幕显示会出现拉伸，这属于正常现象）*
 
-**我们收到多起报告，将2.1.0版本的新3DS留在睡眠模式下很长一段时间会导致变砖。因此你应该避免将设备长时间停留在睡眠模式下，并尽快完成第四部分的剩余步骤（仅针对长时间停留在睡眠模式下的设备，不是指正在使用的设备）**
-
-1. 通过浏览器访问`http://dukesrg.github.io/2xrsa.html?arm11.bin`
-2. OTPHelper将会启动。选择"Dump otp.bin (0x100)"选项
-3. 退回到主菜单，按下Select键弹出你的SD卡
-4. 将SD卡插入你的电脑，拷贝`otp.bin`到你电脑上一个安全的地方		
-10. 确保`otp.bin`文件的大小是256 bytes（字节）
-11. 将`otp.bin`文件备份到多个地方（例如在线文件存储）
-
-##### 第四节 - 恢复系统
-2. 将第一节中制作的备份文件`sysNAND_original.bin`拷贝到你的SD卡根目录
-2. 将你的SD卡插回3DS，然后按B键返回到主菜单
-3. 进入"NAND Backup & Restore"（NAND备份与恢复）
-4. 从`sysNAND_original.bin`文件中恢复SysNAND
-5. 交叉你的手指（英文里就是祈祷好运的意思）
-6. 重启！
+**我们收到多起报告，将2.1.0版本的新3DS留在睡眠模式下很长一段时间会导致变砖。因此你应该避免将设备长时间停留在睡眠模式下，并尽快完成第五部分（仅针对长时间停留在睡眠模式下的设备，不是指正在使用的设备）**
