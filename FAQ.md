@@ -13,6 +13,9 @@
 + <a name="faq_gatewaysky" />**Q:** *I heard about this thing I have to pay for (Gateway, Sky3DS, etc), is that something I need?*    
   **A:** No. arm9loaderhax is a superior method of loading hax that runs early in boot and opens up the opportunity for things such as true custom firmware.
 
++ <a name="faq_gatewaysaves" />**Q:** *How do I move saves from an existing Gateway setup to device installed games?*    
+  **A:** See [this](https://gbatemp.net/threads/425743/)
+
 + <a name="faq_need" />**Q:** *What do I need to do this guide?*    
   **A:** This guide can be completely done with free software and **(if you are on 10.6.0 or 10.7.0)** a compatible game   
     *Note: If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.*
@@ -21,7 +24,7 @@
   **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.
 
 + <a name="faq_piracy" />**Q:** *Can I pirate games with this?*    
-  **A:** [Yes](https://github.com/HouseBreaker/Shameless/). Do not ask me any further questions related to piracy than are answered here, there are plenty of other resources for that.
+  **A:** [Yes](https://github.com/Cruel/freeShop/releases). Do not ask me any further questions related to piracy than are answered here, there are plenty of other resources for that.
 
 + <a name="faq_piracy_online" />**Q:** *Can I play online with pirated games without getting banned?*    
   **A:** If you installed the CIA file, you won't get banned. If you are using a flashcart, you might be.
