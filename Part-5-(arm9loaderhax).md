@@ -99,8 +99,7 @@
 
 2. 回到主菜单，按下Select键，弹出SD卡
 4. 将你SD卡根目录下的`emuNAND_original.bin`文件删除
-3. **将你SD下的所有文件备份到你电脑上的一个空文件夹中，因为下一步SD卡上所有文件都会被删除**    
-（如果你做过本教程的第三部分，你可以删除那时做的SD卡备份，用现在的这份代替）
+3. **将你SD下的所有文件备份到你电脑上的一个空文件夹中，因为下一步SD卡上所有文件都会被删除**（如果你做过本教程的第三部分，你可以删除那时做的SD卡备份，用现在的这份代替）
 0. 将你的SD卡插回你的3DS
 2. 在启动时按下Y键以便运行EmuNAND9
 4. 进入"SD Format Options"，选择"Format SD..."
@@ -126,16 +125,16 @@
 10. 在主界面点击HBL的图标，运行一次HBL，确保payload能正常工作
 14. 重启！
 
-如果一切都按照计划进行，arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
+如果一切都按照计划进行，arm9loaderhax已经安装到了你的设备上；你的RedNAND已被复制到你的SysNAND中，你将不再需要用到RedNAND；你有一个CIA安装器，并能通过主界面运行HBL。你的设备现在能自动启动到自制的SysNAND系统。
 
-You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing A. *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
+你现在可以使用Luma3DS Updater来更新你的Luma3DS到最新版，只需运行该程序并按下A键。*（这和系统升级不是一回事；它只会下载并解压最新的Luma3DS文件）*
 
-You will no longer be able to boot without the SD card in, that is normal.    
-You will now boot a Custom Firmware based SysNAND by default.    
-You can now hold Select on boot to launch the Luma3DS configuration menu.    
-You can now hold Start on boot to launch Hourglass9, a full featured NAND tool.    
-You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD management tool.    
-You can now hold X on boot to launch Uncart, a tool for [converting a physical game cart](https://www.reddit.com/r/3dshacks/comments/4hwuhf/) to an installable file.    
-You can remove any extra files from the root of the SD card that are not in the image.    
+如果设备中没有插入SD卡，你将没法启动系统。这是正常的。    
+你将默认启动到一个自制的SysNAND系统。    
+你可以在启动时按下Select键，进入Luma3DS的设置菜单。    
+你可以在启动时按下Start键运行Hourglass9，它是一个功能完备的NAND管理工具。    
+你可以在启动时按下Y键运行EmuNAND9，它是一个功能完备的RedNAND及SD卡管理工具。    
+你可以在启动时按下X键运行Uncart，它能[将一个游戏卡带转换成一个可安装的文件](https://www.reddit.com/r/3dshacks/comments/4hwuhf/)。    
+你可以将下图中没有的文件和文件夹从SD卡中删除：    
 
 ![SD Card](http://i.imgur.com/TbXejSM.png)
