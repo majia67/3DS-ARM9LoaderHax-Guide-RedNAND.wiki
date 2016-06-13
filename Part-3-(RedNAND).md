@@ -24,25 +24,17 @@ NAND本身*不保存* 任何用户数据（游戏、存档、dlc（downloadable 
 
 之后，我们将RedNAND而不是SysNAND升级到最新版本，因为我们还需要利用其中的arm9内核漏洞。
 
-#### 准备工作
+#### 你需要
 
-* [slot0x11key96.bin](https://mega.nz/#!IgdFVJiK!TTdhiZ25uxoWlciIySVOynTcHCh8Oyp9JQMzu4opPy4) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDZzB5dUhtMjlfcnc/view?usp=sharing))
-* [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
 * 最新版的[EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * 最新版的[TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
 * 最新版的[Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
-* *新3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing))压缩包
-* *老3DS:*
-    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing))压缩包
 
-#### 具体步骤
+#### 详细步骤
 
-1. 将`slot0x11key96.bin`和`slot0x25keyX.bin`拷贝到你的SD卡根目录
 2. 从Luma3DS压缩包中，拷贝`Luma3DS.dat`文件，`3ds`文件夹和`luma`文件夹到你的SD卡根目录
-3. **从Luma3DS NTR Firmware压缩包中拷贝`firmware.bin`到你SD卡上面的`/luma/`文件夹下**
 4. 从EmuNAND9压缩包中拷贝并覆盖`3ds`文件夹到你的SD卡根目录
-5. 从TinyFormat压缩包中拷贝`TinyFormat`文件夹到你SD卡上面的`3ds`文件夹下
+5. 从TinyFormat压缩包中拷贝并覆盖`3ds`文件夹到你SD卡的根目录
 6. **将你SD上的所有文件备份到电脑上。所有的文件在下一步将会被删除**
 7. 将你的SD卡重新插回你的3DS，使用你的进入方式进入HBL
 8. 打开EmuNAND9 **(这可能需要多试几次。如果你试了很多很多次还是不行，你可以重新进行一次降级，确保之前的步骤均正确)**
