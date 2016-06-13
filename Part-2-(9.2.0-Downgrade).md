@@ -2,7 +2,7 @@
 
 **任何** sysUpdater的变种，*不单单* 是PlaiSysUpdater，都有*非常* 小的概率在降级完成并重启时造成"软变砖"。这会造成系统直接启动到 [Nintendo error screen](https://www.3dbrew.org/wiki/ErrDisp) 并引导用户关闭机器。
 
-目前造成这种情况的原因还未知，但可以通过在降级*之前*格式化系统来避免。这个问题似乎在 大使机 或者 装了DSiWare的系统上 特别容易发生。
+目前造成这种情况的原因还未知，但可以通过在降级*之前*格式化系统来避免。这个问题似乎在 大使机（ambassador status） 或者 装了DSiWare的系统上 特别容易发生。
 
 如果该错误发生，*只能* 使用安全模式（A + R + L + 十字上键）升级到最新版本的系统来修复。
 
@@ -55,7 +55,7 @@
 
 #### 具体步骤
 
-**如果你的系统版本已经是9.2.0-20，跳到第18步开始。**
+**如果你的系统版本已经是9.2.0-20，跳到第22步开始。**
 
 1. **现在可以使用[存档管理器](https://github.com/meladroit/svdt/releases)来备份你认为重要的存档（以防万一）**
 2. 从PlaiSysUpdater压缩包中拷贝并覆盖`3ds`文件夹到你的SD卡根目录
@@ -82,6 +82,6 @@
 22. 打开EmuNAND9 **（可能需要多试几次）**
 23. 选择EmuNAND Manager Options，然后将SysNAND备份到`sysNAND.bin`
 24. 在主菜单按下Select键以弹出你的SD卡
-25. 把你的SD卡插入电脑，将`sysNAND.bin`文件拷贝到一个安全的位置，并在不同的地方多做几个备份。这个文件是你今后机器变砖时的救命稻草**（你的备份文件的大小必须和[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面里显示的相吻合，否则你得删掉它，重新再做一份！）**
-26. 拷贝完之后你可以将`sysNAND.bin`从你的SD卡中删除
+25. 把你的SD卡插入电脑，将`sysNAND.bin`和`sysNAND.bin.sha`文件拷贝到一个安全的位置，并在不同的地方多做几个备份。这个文件是你今后机器变砖时的救命稻草**（你的备份文件的大小必须和[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面里显示的相吻合，否则你得删掉它，重新再做一份！）**
+26. 拷贝完之后你可以将`sysNAND.bin`和`sysNAND.bin.sha`文件从你的SD卡中删除
 26. 将SD卡插回你的3DS，然后按下Start键重启
