@@ -47,8 +47,10 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 
 ##### 第一节 - 准备工作
 
-1. **将SD卡根目录下的`emergency_SecureInfo_A`、`emergency_movable.sed`、`emergency_title.db`、`emergency_ticket.db`、、`NCSD_header_[o/n]3ds.bin`和`firm0firm1.xorpad`文件拷贝到你计算机上一个安全的位置，并把它们备份到多个位置（如在线文件存储）。 它们不能替代NAND备份，但如果你丢失了备份，它们能使你免于丢失全部数据（在进一步的研究和开发完成之后）**
-2. 从你SD卡根目录删除`emergency_SecureInfo_A`、`emergency_movable.sed`、`emergency_title.db`、`emergency_ticket.db`、`NCSD_header_[o/n]3ds.bin`和`firm0firm1.xorpad`文件。
+1. **将SD卡根目录下的
+`emergency_SecureInfo_A`、`emergency_movable.sed`、`emergency_title.db`、`emergency_ticket.db`、`NCSD_header_[o/n]3ds.bin`和`firm0firm1.xorpad`文件拷贝到你计算机上一个安全的位置，并把它们备份到多个位置（如在线文件存储）。 它们不能替代NAND备份，但如果你丢失了备份，它们能使你免于丢失全部数据（在进一步的研究和开发完成之后）**
+2. 从你SD卡根目录删除
+`emergency_SecureInfo_A`、`emergency_movable.sed`、`emergency_title.db`、`emergency_ticket.db`、`NCSD_header_[o/n]3ds.bin`和`firm0firm1.xorpad`文件。
 2. 如果你的SD卡根目录有`EmuNAND9`文件夹，将其删除
 3. 解压缩`data_input_v2.zip`，拷贝`a9lh`文件夹到你的SD卡根目录
 3. 将arm9loaderhax压缩包中的`payload_stage1.bin`和`payload_stage2.bin`拷贝到你SD卡下的`a9lh`目录中
