@@ -45,88 +45,88 @@
 
 ##### 第一节 - 准备工作
 
-2. Delete the `EmuNAND9` folder from the root of your SD card if you have one
-3. Copy the `a9lh` folder from `data_input.zip` to the root of your SD Card
-3. Copy and merge the `a9lh` folder from `payload_input.zip` to the root of your SD Card
-4. **Copy your console specific `OTP.bin` (the one you got in Part 4) to the `/a9lh/` folder on the root of your SD card**
-1. Copy and merge the `3ds` folder from the SafeA9LHInstaller zip to the root of your SD card
-2. Copy `SafeA9LHInstaller.dat` from the SafeA9LHInstaller zip to the root of your SD card
-3. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the root of your SD card
-4. Copy `lumaupdate_1.2.0.cia` to the root of your SD card
-1. Copy `arm9loaderhax.bin` and the `luma` folder from the Luma3DS zip to the root of your SD card
-7. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card
-5. In the `/luma/payloads` folder, rename `Hourglass9.bin` to `start_Hg9.bin`
-1. Copy and merge the `3DS` folder from the EmuNAND9 zip to the root of your SD card
-7. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/luma/payloads/` folder on your SD card
-5. In the `/luma/payloads` folder, rename `EmuNAND9.bin` to `y_EmuN9.bin`
-7. Copy `arm9loaderhax.bin` from the Uncart zip to the `/luma/payloads/` folder on your SD card
-5. **In the `/luma/payloads` folder, rename `arm9loaderhax.bin` to `x_Uncart.bin`**
-1. Copy `aeskeydb.bin` to the root of your SD card
-3. Copy `firmware.bin` from the Luma3DS NTR Firmware zip to the `/luma/` folder on your SD card
-2. Copy your `emuNAND_original.bin` backup from Section I of Part 4 to the root of your SD card
+2. 如果你的SD卡根目录有`EmuNAND9`文件夹，将其删除
+3. 解压缩`data_input.zip`，拷贝`a9lh`文件夹到你的SD卡根目录
+3. 解压缩`payload_input.zip`，拷贝`a9lh`文件夹并覆盖到你的SD卡根目录
+4. **将你设备专属的`OTP.bin`（你在第四部分获得）拷贝到你SD卡根目录下的`/a9lh/`文件夹中**
+1. 将SafeA9LHInstaller压缩包中的`3ds`文件夹拷贝并覆盖到你的SD卡根目录
+2. 将SafeA9LHInstaller压缩包中的`SafeA9LHInstaller.dat`文件拷贝到你的SD卡根目录
+3. 将hblauncher_loader压缩包中的`hblauncher_loader.cia`文件拷贝到你的SD卡根目录
+4. 将`lumaupdate_1.2.0.cia`拷贝到你的SD卡根目录
+1. 将Luma3DS压缩包中的`arm9loaderhax.bin`和`luma`文件夹拷贝到你的SD卡根目录
+7. 将Hourglass9压缩包中的`Hourglass9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下
+5. 在`/luma/payloads`文件夹中，将`Hourglass9.bin`重命名为`start_Hg9.bin`
+1. 将EmuNAND9压缩包中的`3ds`文件夹拷贝并覆盖到你的SD卡根目录
+7. 将EmuNAND9压缩包中的`EmuNAND9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下
+5. 在`/luma/payloads`文件夹中，将`EmuNAND9.bin`重命名为`y_EmuN9.bin`
+7. 将Uncart压缩包中的`arm9loaderhax.bin`文件拷贝到你SD卡的`/luma/payloads/`
+5. **在`/luma/payloads`文件夹中，将`arm9loaderhax.bin`重命名为`x_Uncart.bin`**
+1. 将`aeskeydb.bin`文件拷贝到你的SD卡根目录
+3. 将Luma3DS NTR Firmware压缩包中的`firmware.bin`文件拷贝到`/luma/`文件夹中
+2. 将第四部分第一节中的`emuNAND_original.bin`备份拷贝到你的SD卡根目录
 
-##### Section II - Installing arm9loaderhax
+##### 第二节 - 安装arm9loaderhax
 
-12. Reinsert your SD card into your 3DS
-14. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch SafeA9LHInstaller
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Hold select on boot to enter the Luma3DS menu.     
-  + If you get a black screen, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).    
-  + If you boot to SafeA9LHInstaller, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_safe_a9lh).
+12. 将你的SD卡插回你的3DS
+14. 在SysNAND上通过你所选的进入点进入HBL
+13. 运行SafeA9LHInstaller
+14. 选择Full Install
+15. 安装程序将在你的设备上安装arm9loaderhax（速度很快）
+16. 在启动时按下select键，进入Luma3DS的菜单
+  + 如果黑屏，参见[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting#ts_sys_a9lh).    
+  + 如果你进入了SafeA9LHInstaller，参见[问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting#ts_safe_a9lh).
 
-##### Section III - Configuring Luma3DS
+##### 第三节 - 配置Luma3DS
 
-1. Use the A button and the D-Pad to turn on the following:    
- + "Autoboot SysNAND"
- + "SysNAND is updated"
- + "Force A9LH detection"
- + "Show current NAND in System Settings"
- + "Show GBA boot screen in patched AGB_FIRM"
-2. If you are using a New 3DS, you should *also* enable the following:
- + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
-2. Press Start to save and reboot
+1. 通过方向键和A键来启用以下设置：    
+ + "Autoboot SysNAND"（自动启动SysNAND）
+ + "SysNAND is updated"（SysNAND已更新到最新版）
+ + "Force A9LH detection"（强制A9LH检测）
+ + "Show current NAND in System Settings"（在系统设置中显示当前NAND）
+ + "Show GBA boot screen in patched AGB_FIRM"（在打过补丁的AGB_FIRM中显示GBA的启动画面）
+2. 如果你正在使用新3DS，你*还*应该启用如下设置：
+ + 移动"New 3DS CPU"设置栏的光标到"Clock+L2(x)"，以提升游戏性能
+2. 按下Start键保存设置并重启
 
-##### Section IV - Copying RedNAND data to SysNAND
+##### 第四节 - 将RedNAND数据拷贝到SysNAND
 
-11. Reboot, then open Hourglass9 from arm9loaderhax by holding Start on boot
-1. Go to "SysNAND Backup/Restore..."
-2. Select "SysNAND Restore"
-3. Confirm and restore from `emuNAND_original.bin`
+11. 重启，在启动时按下Start键，以便通过arm9loaderhax启动Hourglass9
+1. 进入"SysNAND Backup/Restore..."
+2. 选择"SysNAND Restore"
+3. 确认，以便从`emuNAND_original.bin`文件中还原备份
 
-##### Section V - Removing RedNAND from your SD
+##### 第五节 - 将你SD卡上的RedNAND删除
 
-2. Press Select on the main menu to eject your SD card
-4. Delete `emuNAND_original.bin` from the root of your SD card
-3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**    
-(if you followed Part 3 of this guide, you can delete the SD card backup from that - this will replace it)
-0. Reinsert your SD card into your 3DS.
-2. Hold Y on boot to launch EmuNAND9
-4. Go to "SD Format Options", then "Format SD..."
-5. Select the "Format SD (No EmuNAND)" option
-9. Ignore the `starter.bin` prompt and continue
-6. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
+2. 回到主菜单，按下Select键，弹出SD卡
+4. 将你SD卡根目录下的`emuNAND_original.bin`文件删除
+3. **将你SD下的所有文件备份到你电脑上的一个空文件夹中，因为下一步SD卡上所有文件都会被删除**    
+（如果你做过本教程的第三部分，你可以删除那时做的SD卡备份，用现在的这份代替）
+0. 将你的SD卡插回你的3DS
+2. 在启动时按下Y键以便运行EmuNAND9
+4. 进入"SD Format Options"，选择"Format SD..."
+5. 选择"Format SD (No EmuNAND)"
+9. 忽略有关`starter.bin`的提示并继续
+6. 回到主菜单，按下Select键，弹出SD卡
+9. 将你的SD卡插入电脑，并把所有文件复制回去
 
-##### Section VI - Finalising setup
+##### 第五节 - 收尾工作
 
-14. Reinsert your SD card into your 3DS
-15. From EmuNAND Manager Options, make a backup of SysNAND to `sysNAND.bin`
-14. Press Select on the main menu to eject your SD card, then put it in your computer
-17. Rename `sysNAND.bin` to `sysNAND-A9LHAX.bin` and copy it to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-15. Delete `sysNAND-A9LHAX.bin` from your SD card
-7. Reinsert your SD card into your 3DS then press Start to reboot
-6. Update your CFW SysNAND to the latest version using system settings (if it is not already)
-8. Open Health and Safety (which is now FBI)
-9. Select "SD"
-9. Navigate to `hblauncher_loader.cia` and press A to install
-9. Navigate to `lumaupdate_1.2.0.cia` and press A to install
-10. Exit with the home button
-10. Launch the Homebrew Launcher from the home menu icon at least once to ensure the payload is functional
-14. Reboot!
+14. 将你的SD卡插回你的3DS
+15. 在EmuNAND Manager Options中，给SysNAND做一个备份，起名`sysNAND.bin`
+14. 回到主菜单，按下Select键，弹出SD卡，并插入你的电脑
+17. 将`sysNAND.bin`改名为`sysNAND-A9LHAX.bin`，并将它拷贝到你电脑中一个安全的位置；这是一个带有arm9loaderhax的系统备份**（你的备份文件必须与[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
+15. 将SD卡上的`sysNAND-A9LHAX.bin`文件删除
+7. 将你的SD卡插回你的3DS，按下Start键重启
+6. 通过系统设置，将你的自制SysNAND系统升级到最新版本（如果还没有的话）
+8. 打开Health and Safety（现在是FBI）
+9. 选择"SD"
+9. 选择`hblauncher_loader.cia`文件，按A键安装
+9. 选择`lumaupdate_1.2.0.cia`文件，按A键安装
+10. 按下home键退出
+10. 在主界面点击HBL的图标，运行一次HBL，确保payload能正常工作
+14. 重启！
 
-If everything has gone according to plan, arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
+如果一切都按照计划进行，arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
 
 You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing A. *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
 
