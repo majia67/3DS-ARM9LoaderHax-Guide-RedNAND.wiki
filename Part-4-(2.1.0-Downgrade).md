@@ -65,12 +65,12 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 12. 重启并进入SysNAND
 3. **确保你的Wifi是打开的（没有在SysNAND的桌面菜单设置中被禁用），否则你只能通过拔电池来把Wifi开关重置为开**
 2. 在SysNAND上通过你所选的进入点进入HBL
-11. 打开Decrypt9**（有时会需要多试几次）**，然后进入"EmuNAND Options"（EmuNAND选项），选择"Health & Safety Dump"选项来导出Health & Safety（健康与安全）应用到`hs.app`文件**（你可以使用十字上、下/左、右键来改变文件名）**
+11. 打开Decrypt9**（有时会需要多试几次）**，然后进入"Miscellaneous... (EmuNAND)"（杂项... EmuNAND），选择"Health & Safety Dump"选项来导出Health & Safety（健康与安全）应用到`hs.app`文件**（你可以使用十字上、下/左、右键来改变文件名）**
 12. 按下Select键弹出你的SD卡，然后插入到你的电脑上
 13. 解压Universal Inject Generator，然后将SD卡上的`hs.app`和FBI压缩包中的`FBI.cia`拷贝到`input`文件夹下
 14. 双击`go.bat`*（Linux / Mac用户从Terminal（终端）执行`go.sh`）*
 15. 将`FBI_inject_with_banner.app`拷贝到你的SD卡根目录，然后将SD卡重新插回3DS
-16. 在Decrypt9上按下B键，然后进入"EmuNAND Options"，选择"Health & Safety Inject"选项
+16. 在Decrypt9上按下B键，然后进入"Miscellaneous... (EmuNAND)"，选择"Health & Safety Inject"选项
 17. 按下键一次，选择`FBI_inject_with_banner.app`，然后按下A键确认注入
 18. 回到主菜单，然后按下Start键重启
 19. 在SysNAND上通过你所选的进入点进入HBL
