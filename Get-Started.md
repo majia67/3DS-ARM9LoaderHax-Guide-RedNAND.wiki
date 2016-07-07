@@ -20,4 +20,4 @@
 
 系统版本是9.3.0~10.7.0：从“第一部分 - 自制程序”开始，完成全部教程。
 
-系统版本是11.0.0：你必须[硬降你的系统版本](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)
+系统版本是11.0.0：你必须[硬降级你的系统](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)
