@@ -1,12 +1,10 @@
-### [开始前必读（翻译见下）](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+[**任何** sysUpdater的变种，*不单单* 是PlaiSysUpdater，都有*非常* 小的概率在降级完成并重启时造成"软变砖"。这会造成系统直接启动到 Nintendo error screen并引导用户关闭机器。](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-**任何** sysUpdater的变种，*不单单* 是PlaiSysUpdater，都有*非常* 小的概率在降级完成并重启时造成"软变砖"。这会造成系统直接启动到 [Nintendo error screen](https://www.3dbrew.org/wiki/ErrDisp) 并引导用户关闭机器。
+[目前造成这种情况的原因还未知，但可以通过在降级*之前*格式化系统来避免。这个问题似乎在 大使机（ambassador status） 或者 装了DSiWare的系统上 特别容易发生。](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-目前造成这种情况的原因还未知，但可以通过在降级*之前*格式化系统来避免。这个问题似乎在 大使机（ambassador status） 或者 装了DSiWare的系统上 特别容易发生。
+[如果该错误发生，*只能* 使用安全模式（A + R + L + 十字上键）升级到最新版本的系统来修复。](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-如果该错误发生，*只能* 使用安全模式（A + R + L + 十字上键）升级到最新版本的系统来修复。
-
-目前最新版本的系统（11.0.0）已经完全屏蔽了软降级。如果遇到这个错误并升级到了最新的系统版本，就只能使用[硬降级](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade)来降低系统版本。
+[目前最新版本的系统（11.0.0）已经完全屏蔽了软降级。如果遇到这个错误并升级到了最新的系统版本，就只能使用硬降级来降低系统版本。](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
 ---
 
