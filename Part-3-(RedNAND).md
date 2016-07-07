@@ -47,7 +47,9 @@ NAND本身*不保存* 任何用户数据（游戏、存档、dlc（downloadable 
 15. 使用你的进入方式进入HBL
 16. 打开Luma3DS（有时会黑屏，再多试几次）
 17. 激活"Show current NAND in System Settings"选项
-18. 按下Start键引导RedNAND（每次你想引导RedNAND你都需要从HBL运行Luma3DS）
+18. 按下Start键引导RedNAND
+ + 每次你想引导RedNAND，你都需要从HBL运行Luma3DS
+ + 耐心等待，已经有多名玩家向我们反映，初始启动可能会长达两分钟的时间！
 19. 如果你进入了系统主界面，那么你已经成功地运行了RedNAND
 20. 重启进入SysNAND，使用你的进入方式进入HBL（menuhax总是可以从SysNAND启动HBL）
 21. 打开TinyFormat
@@ -56,6 +58,7 @@ NAND本身*不保存* 任何用户数据（游戏、存档、dlc（downloadable 
 24. 重新在SysNAND上安装menuhax，因为格式化会破坏它
 25. 引导到RedNAND
 26. 打开系统设置
+26. 确保你的DNS设置是“自动获取”
 27. **如果你没有在版本号前面看到"Emu"字样，那么你就不在RedNAND里面。不要升级，找找看哪里出了问题**
 28. 将你的**RedNAND**通过系统设置升级到最新版本（**一旦你退出了系统设置/SD卡管理，你就会回到SysNAND，所以在升级前务必确保你是在RedNAND中！**)
 29. 到目前为止，你都必须通过HBL来运行Luma3DS，并进一步引导RedNAND。完成本教程后你将开机后默认引导进入CFW SysNAND，而不是必须使用RedNAND
