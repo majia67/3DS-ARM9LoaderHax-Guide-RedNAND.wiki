@@ -1,4 +1,4 @@
-### 最后更新：2016年6月14日
+### 最后更新：2016年7月7日
 ## 本教程尽量保证及时和英文原版同步更新，但是以英文教程为准！刷机有风险，风险需自负！
 
 **目前已完成主教程翻译。其余辅助章节将陆续完成翻译。主教程的更新升级将放在更高优先级。**
@@ -7,15 +7,11 @@
 
 [AGE (a9lh guide enhancement，一个查看本教程的浏览器辅助工具)](http://bob.me.tz/age/)
 
-[Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)
-
+[Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)     
+[Para visitar este tutorial en Español, pulsa aquí (traducido por Fernando51 e Armastan).](https://github.com/Armastan/Guia/wiki)    
 [Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
-[Para visitar este tutorial en Español, pulsa aquí (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
-[Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)    
-[~~Para visitar este tutorial em Português Brasileiro, clique aqui (traduzido por Haagenti).~~](https://github.com/Haagenti/Guide-pt_BR/wiki)    
+[Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)     
 [Für den Deutschen Guide klickt hier (Übersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
-
-**横线划掉的翻译版教程已经过时，如果按照其指引操作，将会使你的设备变砖！**
 
 #### 请先阅读完整个教程，然后再开始操作。
 
