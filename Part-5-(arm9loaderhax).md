@@ -20,28 +20,24 @@
 
 当arm9loaderhax安装好，并且Luma3DS正确配置之后，我们将SD卡上的数据备份，然后用EmuNAND9格式化它来移除RedNAND，恢复之前被它占用的空间。
 
-在这个过程当中，我们还会安装像**FBI** *（安装CIA格式的游戏和应用）*，**Luma3DS Updater（升级助手）** *（轻松升级我们安装的CFW）*，**Uncart** *（将数字卡带的内容转换为CIA）*，**Hourglass9** *（使我们在启动进入系统前能恢复NAND备份）*和**EmuNAND9** *（管理RedNAND安装，及其它一些有用的功能）*。
+在这个过程当中，我们还会安装像**FBI** *（安装CIA格式的游戏和应用）*，**Luma3DS Updater（升级助手）** *（轻松升级我们安装的CFW）*，**Decrypt9** *（NAND和解密工具，同时也能将游戏卡带的数据转换为CIA）*，**Hourglass9** *（使我们在启动进入系统前能恢复NAND备份）*和**EmuNAND9** *（管理RedNAND安装，及其它一些有用的功能）*。
 
 Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给arm9loaderhax.bin之前启动屏幕（确保任何arm9loaderhax.bin文件都能正常工作），而noscreeninit（非屏幕初始化） arm9loaderhax payloads不会（允许arm9loaderhax.bin在启动时控制诸如屏幕亮度这样的事务）. 你可以选择使用其中一种（本教程原先仅有screeninit payloads）。
-
-**不要在SafeA9LHInstaller v2中使用原来的`payload_input.zip`和`data_input.zip`，否则你的设备将变砖！**
 
 #### 你需要
 
 * [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([镜像](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([镜像](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
 * 最新版的[arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
+ + 请阅读步骤概览中有关"screeninit"和"noscreeninit"的说明
 * 最新版的[SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * 最新版的[hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
 * 最新版的[Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
 * 最新版的[Hourglass9](https://github.com/d0k3/Hourglass9/releases)
 * 最新版的[EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* 最新版的[Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
+* 最新版的[Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
 * 最新版的[Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
-* *新3DS:*
-    + Luma3DS NTR 压缩包[firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing))
-* *老3DS:*
-    + Luma3DS NTR 压缩包[firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing))
+* 最新版的[DspDump](https://github.com/Cruel/DspDump/releases)
 
 #### 详细步骤
 
@@ -54,27 +50,23 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 2. 如果你的SD卡根目录有`EmuNAND9`文件夹，将其删除
 3. 解压缩`data_input_v2.zip`，拷贝`a9lh`文件夹到你的SD卡根目录
 3. 将arm9loaderhax压缩包中的`payload_stage1.bin`和`payload_stage2.bin`拷贝到你SD卡下的`a9lh`目录中
-1. 将SafeA9LHInstaller压缩包中的`3ds`文件夹拷贝并覆盖到你的SD卡根目录
-2. 将SafeA9LHInstaller压缩包中的`SafeA9LHInstaller.dat`文件拷贝到你的SD卡根目录
+2. 将SafeA9LHInstaller压缩包中的`arm11.bin`和`arm9.bin`文件拷贝到你的SD卡根目录
 3. 将hblauncher_loader压缩包中的`hblauncher_loader.cia`文件拷贝到你的SD卡根目录
 4. 将Luma3DS Updater压缩包中的`lumaupdate.cia`文件拷贝到你的SD卡根目录
 1. 将Luma3DS压缩包中的`arm9loaderhax.bin`和`luma`文件夹拷贝到你的SD卡根目录
-7. 将Hourglass9压缩包中的`Hourglass9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下
-5. 在`/luma/payloads`文件夹中，将`Hourglass9.bin`重命名为`start_Hg9.bin`
-1. 将EmuNAND9压缩包中的`3ds`文件夹拷贝并覆盖到你的SD卡根目录
-7. 将EmuNAND9压缩包中的`EmuNAND9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下
-5. 在`/luma/payloads`文件夹中，将`EmuNAND9.bin`重命名为`y_EmuN9.bin`
-7. 将Uncart压缩包中的`arm9loaderhax.bin`文件拷贝到你SD卡的`/luma/payloads/`
-5. **在`/luma/payloads`文件夹中，将`arm9loaderhax.bin`重命名为`x_Uncart.bin`**
+7. 将Hourglass9压缩包中的`Hourglass9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下，并将其改名为`start_Hourglass9.bin
+7. 将EmuNAND9压缩包中的`EmuNAND9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下，并将其重命名为`y_EmuNAND9.bin`
+7. 将Decrypt9WIP压缩包中的`Decrypt9WIP.bin`文件拷贝到你SD卡的`/luma/payloads/`下，并将其重命名为`x_Decrypt9WIP.bin`
 1. 将`aeskeydb.bin`文件拷贝到你的SD卡根目录
-3. 将Luma3DS NTR Firmware压缩包中的`firmware.bin`文件拷贝到`/luma/`文件夹中
-2. 将第四部分第一节中的`emuNAND_original.bin`和`emuNAND_original.bin.sha`文件拷贝到你的SD卡根目录
+3. 将`DspDump.3dsx`文件拷贝到SD卡的`/3ds/`文件夹中
+2. 将第四部分第二节中的`emuNAND_original.bin`和`emuNAND_original.bin.sha`文件拷贝到你的SD卡根目录
 
 ##### 第二节 - 安装arm9loaderhax
 
 12. 将你的SD卡插回你的2.1.0系统下的3DS
 14. 通过浏览器访问`http://dukesrg.github.io/2xrsa.html?arm11.bin`
    + 如果出现错误，[参见这个问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting#ts_browser)
+   + 如果出现花屏，[参见这个问题排查](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Troubleshooting#ts_safe_a9lh_screen)
 14. 选择Full Install
 15. 安装程序将在你的设备上安装arm9loaderhax（速度很快）
 16. 之后启动进入黑屏是正常的（Luma3DS不能加载2.1.0的NAND）
@@ -113,14 +105,13 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 2. 在启动时按下Y键以便运行EmuNAND9
 4. 进入"SD Format Options"，选择"Format SD..."
 5. 选择"Format SD (No EmuNAND)"
-9. 忽略有关`starter.bin`的提示并继续
 6. 回到主菜单，按下Select键，弹出SD卡
 9. 将你的SD卡插入电脑，并把所有文件复制回去
 
 ##### 第六节 - 收尾工作
 
 14. 将你的SD卡插回你的3DS
-15. 在EmuNAND Manager Options中，给SysNAND做一个备份，起名`sysNAND.bin`
+15. 还是在EmuNAND9中，进入EmuNAND Manager Options，给SysNAND做一个备份，起名`sysNAND.bin`
 14. 回到主菜单，按下Select键，弹出SD卡，并插入你的电脑
 17. 将`sysNAND.bin`改名为`sysNAND-A9LHAX.bin`，`sysNAND.bin.sha`改名为`sysNAND-A9LHAX.bin.sha`，并将它们拷贝到你电脑中一个安全的位置；这是一个带有arm9loaderhax的系统备份**（你的备份文件必须与[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
 15. 将SD卡上的`sysNAND-A9LHAX.bin`和`sysNAND-A9LHAX.bin.sha`文件删除
@@ -131,7 +122,9 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 9. 选择`hblauncher_loader.cia`文件，按A键安装
 9. 选择`lumaupdate.cia`文件，按A键安装
 10. 按下home键退出
-10. 在主界面点击HBL的图标，运行一次HBL，确保payload能正常工作
+10. 在主界面点击HBL的图标，运行HBL
+12. 选择"DSP Dump"
+13. 当提示退出时，按下Start键
 14. 重启！
 
 如果一切都按照计划进行，arm9loaderhax已经安装到了你的设备上；你的RedNAND已被复制到你的SysNAND中，你将不再需要用到RedNAND；你有一个CIA安装器，并能通过主界面运行HBL。你的设备现在能自动启动到自制的SysNAND系统。
@@ -141,11 +134,13 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 如果设备中没有插入SD卡，你将没法启动系统。这是正常的。    
 你将默认启动到一个自制的SysNAND系统。    
 你可以在启动时按下Select键，进入Luma3DS的设置菜单。    
-你可以在启动时按下Start键运行Hourglass9，它是一个功能完备的NAND管理工具。    
+你可以在启动时按下Start键运行Hourglass9，它是一个在arm9loaderhax环境下安全的NAND管理工具。    
 你可以在启动时按下Y键运行EmuNAND9，它是一个功能完备的RedNAND及SD卡管理工具。    
-你可以在启动时按下X键运行Uncart，它能[将一个游戏卡带转换成一个可安装的文件](https://www.reddit.com/r/3dshacks/comments/4hwuhf/)。    
+你可以在启动时按下X键运行Decrypt9，一个功能完备的NAND和解密工具，同时也能[将游戏卡带的数据转换为可安装文件](https://www.reddit.com/r/3dshacks/comments/4qgap3/)。    
 
 你可以参照[升级arm9loaderhax](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Updating-arm9loaderhax)页面的指南，升级你的arm9loaderhax
+
+如果要使用[NTR CFW](https://github.com/44670/BootNTR/)，从[这里](https://github.com/44670/BootNTR/releases)下载最新版本的压缩包，获取`ntr.bin`文件，将其拷贝到SD卡的根目录，然后从[这里](https://github.com/astronautlevel2/BootNTR/releases/)下载安装`BootNTR.cia`。
 
 你可以将下图中没有的文件和文件夹从SD卡中删除：    
 
