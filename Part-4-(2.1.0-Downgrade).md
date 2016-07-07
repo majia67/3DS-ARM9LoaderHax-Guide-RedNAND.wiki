@@ -65,14 +65,17 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 12. 重启并进入SysNAND
 3. **确保你的Wifi是打开的（没有在SysNAND的桌面菜单设置中被禁用），否则你只能通过拔电池来把Wifi开关重置为开**
 2. 在SysNAND上通过你所选的进入点进入HBL
-11. 打开Decrypt9**（有时会需要多试几次）**，然后进入"Miscellaneous... (EmuNAND)"（杂项... EmuNAND），选择"Health & Safety Dump"选项来导出Health & Safety（健康与安全）应用到`hs.app`文件**（你可以使用十字上、下/左、右键来改变文件名）**
+11. 打开Decrypt9**（有时会需要多试几次）**，选择"EmuNAND Options" -> "Miscellaneous..." -> "Health & Safety Dump"，导出Health & Safety（健康与安全）应用到`hs.app`文件**（你可以使用十字上、下/左、右键来改变文件名）**
 12. 按下Select键弹出你的SD卡，然后插入到你的电脑上
 13. 解压Universal Inject Generator，然后将SD卡上的`hs.app`和FBI压缩包中的`FBI.cia`拷贝到`input`文件夹下
-14. 双击`go.bat`*（Linux / Mac用户从Terminal（终端）执行`go.sh`）*
+14. 双击`go.bat`*（Linux用户从Terminal（终端）执行`go.sh`，Mac用户双击`Mac_inject_launcher.app`）*
 15. 将`FBI_inject_with_banner.app`拷贝到你的SD卡根目录，然后将SD卡重新插回3DS
-16. 在Decrypt9上按下B键，然后进入"Miscellaneous... (EmuNAND)"，选择"Health & Safety Inject"选项
-17. 按下键一次，选择`FBI_inject_with_banner.app`，然后按下A键确认注入
+16. 在Decrypt9上按下B键，选择"EmuNAND Options" -> "Miscellaneous..." -> "Health & Safety Inject"选项
+17. 按方向下键一次，选择`FBI_inject_with_banner.app`，然后按下A键确认注入
 18. 回到主菜单，然后按下Start键重启
+
+##### 第二节 - NAND备份
+
 19. 在SysNAND上通过你所选的进入点进入HBL
 20. 打开OTPHelper（有时会需要多试几次）
 21. 选择"NAND Backup & Restore"
@@ -82,18 +85,25 @@ OTPHelper会首先检查你的设备是不是新3DS。如果是，它会应用�
 8. 将SD卡插入电脑，拷贝`sysNAND_original.bin`、`emuNAND_original.bin`、`sysNAND_original.bin.sha`和`emuNAND_original.bin.sha`到一个安全的地方，因为你之后会需要用到它们**（你的备份文件必须与[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
 9. 将SD卡上的`emuNAND_original.bin`文件删掉
 9. 如果你的SD卡比较小，需要额外的空间，将SD卡上的`sysNAND_original.bin`文件也删掉
+
+##### 第三节 - RedNAND准备
+
 18. 将你的SD卡插回3DS，同时按下Start和右键以重启，并使用任何自制系统启动到RedNAND（如果你是参照本教程第3部分做的，你可以从HBL中运行Luma3DS来启动）
 19. 在RedNAND上运行Health and Safety应用（现在是FBI）
 20. 移动光标到`TinyFormat.cia`，然后按A键安装
 21. 按下home键退出FBI，然后点击运行主界面上的TinyFormat图标
 7. 按下Y键格式化**RedNAND**
 8. 重启进入RedNAND，完成初始化过程，但*不要*登陆你的Nintendo Network ID（任天堂网络ID，NNID）
-9. **重复第29 - 33步，不能跳过（换句话说，你要用TinyFormat格式化你的RedNAND两次，否则你的设备有可能在降级的时候变砖）**
-10. 移除对设备进行过的任何TWL修改，否则PlaiSysUpdater会出错（如果你不知道这是在干嘛，别担心，因为大多数用户都不会做这个修改）
+ + 耐心等待，已经有多名玩家向我们反映，初始启动可能会长达两分钟的时间！
+9. **重复第1~6步，不能跳过（换句话说，你要用TinyFormat格式化你的RedNAND两次，否则你的设备有可能在降级的时候变砖）**
+10. 移除对设备进行过的任何TWL_FIRM修改，否则PlaiSysUpdater会出错（如果你不知道这是在干什么，请不必担心，因为大多数用户都不需要做这一步） 
+ + 如果要这么做，使用[3DNUS](https://github.com/zoltx23/3DNUS/releases)下载TWL_FIRM的CIA备份文件，然后安装它
+ + 新3DS TWL_FIRM Title ID: `0004013820000102`
+ + 老3DS / 2DS TWL_FIRM Title ID: `0004013800000102`
 19. 运行Health and Safety应用（现在是FBI）
 20. 移动光标到`PlaiSysUpdater.cia`，然后按A键安装
 
-##### 第二节 - 降级
+##### 第四节 - 降级
 26. 重启进入SysNAND，通过你所选的进入点进入HBL
 27. 打开OTPHelper，进入"NAND Backup and Restore"，选择"EmuNAND Backup"选项
 28. 将你的RedNAND备份到`emuNAND_formatted.bin`文件
