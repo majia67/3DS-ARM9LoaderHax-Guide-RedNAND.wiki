@@ -1,17 +1,13 @@
 ### 最后更新：2016年7月7日
 ## 本教程尽量保证及时和英文原版同步更新，但是以英文教程为准！刷机有风险，风险需自负！
 
-**目前已完成主教程翻译。由于本人时间有限，主教程（Get Started +　Part1~Part5）的更新升级将放在最高优先级，其余辅助章节翻译和更新时间不定，非常欢迎其他人帮助我一起做这个工作。**
+**目前已完成主教程翻译。由于本人时间有限，主教程（Get Started +　Part1~Part5）的更新升级将放在最高优先级，其余辅助章节翻译和更新时间不定。**
 
-**这段时间陆陆续续有其它玩家对翻译进行润色，感谢大家的齐心协力。但是请注意不要将我没有翻译的某些英文单词直接修改成中文，因为这往往是实际操作时用到的软件中的具体显示内容，修改后会对其它人刷机造成障碍。更好的办法是在后面加一个括号，放上中文翻译。谢谢配合！**
+**由于Donations页面被人恶意修改，如果曾经向其Bitcoin账户汇款的人，请立即向Bitcoin管理方申诉并尝试追回，我可以提供相关证据辅助。同时我决定关闭wiki的公共编辑权限。如果您有兴趣参与到教程的编辑，可以给我发邮件联系。**
 
 [AGE (a9lh guide enhancement，一个查看本教程的浏览器辅助工具)](http://bob.me.tz/age/)
 
-[Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)     
-[Para visitar este tutorial en Español, pulsa aquí (traducido por Fernando51 e Armastan).](https://github.com/Armastan/Guia/wiki)    
-[Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
-[Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)     
-[Für den Deutschen Guide klickt hier (Übersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
+[Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)       
 
 #### 请先阅读完整个教程，然后再开始操作。
 
