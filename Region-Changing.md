@@ -1,87 +1,87 @@
-This is add-on section for region changing your arm9loaderhax CFW SysNAND. This is done by installing the CIAs for and injecting the SecureInfo_A file from the region you want to switch to.
+这是变更arm9loaderhax自制系统SysNAND区域的附加章节。我们通过安装一些CIA文件并将希望变更的区域代码注入SecureInfo_A文件来完成。
 
-**You MUST have already completed Part 5 and installed arm9loaderhax + Luma3DS to use this.**
+**在进行本章节之前，必须完成第五部分并且安装arm9loaderhax和Luma3DS。**
 
-**You SHOULD have confirmed functional NAND backups of your arm9loaderhax 3DS (such as `sysNAND-A9LHAX.bin`) in case something goes wrong.**
+**你必须确认你已经做好了有效的NAND备份 （例如 `sysNAND-A9LHAX.bin`） 以防出现各种错误**
 
-*For the eShop to be functional (Old 3DS only, New 3DS cannot access eShop after region change), you MUST [delete your eShop account](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) before starting then format the system once you have completed all steps. You will lose all user data such as games, DLC, themes, and saves (unless you back them up with something like [JK Save Manager](https://gbatemp.net/threads/413143/)).*
-Note that region changing is experimental and can break several things.
+*为了使得eShop可以正常使用 （老3DS限定, 新3DS在区域变更后将无法访问eShop）, 在开始之前，你必须 [删除你的eShop账户](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account)，在完成所有步骤之后格式化你的系统。上述操作会丢失所有的用户数据，包括安装在SD卡的3DS游戏，DLC，主题和存档 （除非你使用了类似 [JK Save Manager](https://gbatemp.net/threads/413143/)的工具做了备份）.*
+请注意区域变更是实验性质的，他会破坏一些现有的功能。
 
-**Region changing is almost completely unnecessary since Luma3DS now supports out of region games and individual [title region emulation](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage).**
+**Luma3DS现在已经支持跨区游戏和独立[区域模拟](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage)，区域变更已经变得几乎没有必要。**
 
-#### What you need
+#### 你需要的文件
 
-* The latest release of [sysUpdater](https://github.com/profi200/sysUpdater/releases)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases)
-* The latest build of [GodMode9](https://mega.nz/#!Fh0SHSCJ!wca8zg6cSIGwVVjmPJH_kda9h1BfG5pNYxrPrnd-c6Y) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDUnhRRjhJTVZOQ0k))
-* The 9.2.0 firmware pack zip file for your device and the region you want to switch to:    
-**Note that the New 3DS 9.2.0 packs are not the same as the ones in Part 2**
- +    [New 3DS 9.2.0 (Region Change) - EUR](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
- +    [New 3DS 9.2.0 (Region Change) - JAP](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
- +    [New 3DS 9.2.0 (Region Change) - USA](https://mega.nz/#!1oc0XASa!kAeUYyKEKFwdnE31c2hNHjvavSkE5HThDNLpMqXHH4o) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDUURZUmc2d0VSVW8/view?usp=sharing))    
+* 最新版本的 [sysUpdater](https://github.com/profi200/sysUpdater/releases)
+* 最新版本的 [FBI](https://github.com/Steveice10/FBI/releases)
+* 最新构建的 [GodMode9](https://mega.nz/#!Fh0SHSCJ!wca8zg6cSIGwVVjmPJH_kda9h1BfG5pNYxrPrnd-c6Y) ([镜像](https://drive.google.com/open?id=0BzPfvjeuhqoDUnhRRjhJTVZOQ0k))
+* 针对你的设备和你想变更区域的9.2.0固件包:    
+**注意新3DS的9.2.0系统固件包与第二部分的不同**
+ +    [新 3DS 9.2.0 （区域变更） - 欧版](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
+ +    [新 3DS 9.2.0 （区域变更） - 日版](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
+ +    [新 3DS 9.2.0 （区域变更） - 美版](https://mega.nz/#!1oc0XASa!kAeUYyKEKFwdnE31c2hNHjvavSkE5HThDNLpMqXHH4o) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDUURZUmc2d0VSVW8/view?usp=sharing))    
  ~
- +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
+ +    [老 3DS 或 2DS 9.2.0 - 欧版](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+ ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
+ +    [老 3DS 或 2DS 9.2.0 - 日版](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+ ) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
+ +    [老 3DS 或 2DS 9.2.0 - 美版](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([镜像](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
 
-#### Instructions
+#### 操作指南
 
-**Some consoles have a `SecureInfo_B` instead of `SecureInfo_A`; this is fine and you should use `SecureInfo_B` for the relevant steps.**    
+**一些设备只有 `SecureInfo_B` 而不是 `SecureInfo_A`；这是正常现象，使用`SecureInfo_B` 来完成相关的步骤。**    
 
-1. Copy `GodMode9.bin` from the GodMode9 zip to the `/luma/payloads` folder on your SD card
-1. Rename `GodMode9.bin` in `/luma/payloads` to `up_GodMode9.bin`
-1. Copy `sysUpdater.cia` from the sysUpdater zip to the root of your SD card
-1. Copy `FBI.cia` from the FBI zip to the root of your SD card
-2. Delete any existing `updates` folder from your SD card if there is one
-3. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Eject your SD card and put it back in your 3DS
-5. Use FBI to install `sysUpdater.cia` and `FBI.cia` *(keep track of which FBI was installed via CIA and which was injected into H&S)*
-6. Get back to the home menu then open sysUpdater
-7. Press Y to downgrade to the region you want to switch to
-11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
-13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
-5. Boot into arm9loaderhax GodMode9 by holding Up    
-**(Be VERY careful with this tool, it can brick you if you misuse it, even with arm9loaderhax installed!)**
-14. Navigate to `SYSNAND CTRNAND` -> `rw` -> `sys`
-15. Press Y on `SecureInfo_A` to copy it
-16. Press Y to paste a copy of `SecureInfo_A`
-17. Select "Copy path(s)"
-18. Press A to unlock SysNAND writing, then input the key combo given
-20. Use the D-Pad to rename the file to `SecureInfo_C`, pressing A when you're done (overwrite any existing `SecureInfo_C`)
-18. Scroll down to the `SecureInfo_C` you just pasted
-21. Press A on `SecureInfo_C` then select "Show in Hexeditor"
-22. Press A to continue
-23. Press A to enter edit mode
-11. Go to the beginning of line 00000100 and press A on it
-12. Hold A while pressing Up or Down on the D-Pad to edit the number
-13. Change the first number pair on line 00000100 to the following pair that corresponds to *the region you want to change to*:
-    - "00" : JPN
-    - "01" : USA
-    - "02" : EUR
-13. Press B to exit edit mode, then press B again to return to the directory
-19. You should see both a `SecureInfo_A` and `SecureInfo_C` if everything was done properly. (`SecureInfo_C` is used in place of `SecureInfo_A` when using Luma3DS if it detects the file on boot)
-16. Press Start to reboot
-11. Launch the FBI which was installed via CIA earlier
-12. Navigate to the "Titles" menu
+1. 将GodMode9 zip中的 `GodMode9.bin` 文件解压到SD卡的 `/luma/payloads` 目录下
+2. 将 `/luma/payloads` 文件夹下的 `GodMode9.bin` 重命名成 `up_GodMode9.bin`
+3. 将sysUpdater zip中的 `sysUpdater.cia` 解压到你的SD卡根目录下
+4. 将 FBI zip中的 `FBI.cia` 解压到你的SD卡根目录下
+5. 如果你的SD根目录有 `updates` 文件夹，删除它
+6. 将9.2.0系统固件压缩包中的 `updates` 文件夹解压到你的SD卡的根目录下
+7. 安全删除你的SD卡并将SD卡插回你的3DS
+8. 使用 FBI安装 `sysUpdater.cia` 和 `FBI.cia` *（要记住哪个FBI是通过cia安装的，哪个是注入到Health & Safety（健康与安全）的）*
+9. 回到主界面打开 sysUpdater
+10. 按下 Y 开始降级到你想变更区域的固件
+11. 如果你在安装之前遇到错误，请长按电源按钮关机并重试（这可能出现好几次）
+13. 如果屏幕出现 "Rebooting in 10 seconds" 字样并卡住超过10秒，最好长按电源按钮等待关机后再开。
+5. 开机并按住十字键 `上` 启动arm9loaderhax GodMode9    
+**（使用这个工具时需特别小心，如果使用不当，会让你的3DS变砖，即便你已安装arm9loaderhax！）**
+14. 依次选择 `SYSNAND CTRNAND` -> `rw` -> `sys`
+15. 找到 `SecureInfo_A` 按 Y 复制
+16. 再次按 Y 粘贴 `SecureInfo_A` 的副本
+17. 选择 "Copy path（s）"
+18. 按 A 来解锁 SysNAND写入权限，接着输入屏幕提示的组合键
+20. 使用十字键重命名粘贴的文件，将其修改成 `SecureInfo_C`，然后按 A 完成 （覆盖任何已经存在的 `SecureInfo_C`）
+18. 向下选中你刚刚粘贴的 `SecureInfo_C`
+21. 在 `SecureInfo_C` 上 按 A 然后选择 "Show in Hexeditor"
+22. 按 A 继续
+23. 按 A 进入 编辑模式（edit mode）
+11. 将光标移至 00000100 行的开头并按 A
+12. 按住 A 的同时按十字键的上或下来更改数字
+13. *根据下面的对照表* 更改 00000100 行前两个数字:
+    - "00" : 变更日版
+    - "01" : 变更美版
+    - "02" : 变更欧版
+13. 按 B 退出编辑模式，然后再按 B 回到目录
+19. 完成所有操作后，你必须确认目录同时存在 `SecureInfo_A` 和 `SecureInfo_C` （Luma3DS在启动时如果检测到`SecureInfo_C` 存在，会优先读取 `SecureInfo_C`，而不读取 `SecureInfo_A`）
+16. 按 Start 重启
+11. 启动通过cia安装的FBI
+12. 选择进入 "Titles" 菜单
 
-Scroll past the green titles until you see the red ones begin. These are system titles installed to the internal flash memory of your device, not to the SD card. Many, but not all, of these red system titles will have a "Product Code" on the top screen.
+向下浏览绿色的title直到红色的title出现。这些红色的title是系统title。他们安装在设备内部闪存，而不是在SD卡中。这些红色的系统title几乎都会在上屏幕显示 "Product Code" ，但也有不显示的。 
 
-**Any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" should be ignored for the following instructions!**
+**在进行下面的操作时，对于任何没有 Product Code，或者 Product Code 为 "CTR-P-CTAP" 的红色title需要跳过！**
 
-Look at the following list and determine the letter that corresponds to your PREVIOUS device region. This should be the one from *BEFORE* the region change.
+在下表中找到你原系统区域的代码。它是你进行区域变更 *之前* 的代码。
 
-+ "E" : USA
-+ "J" : JPN
-+ "P" : EUR
++ "E" : 美版
++ "J" : 日版
++ "P" : 欧版
 
-Use the FBI title menu to delete any title whose product code *ends* in the letter corresponding to your previous device region. This will remove leftover system programs designed for your previous region which will cause issues if left installed.
+使用FBI的title menu删除所有以之前设备区域代码*结尾*的title。本操作会删除属于原区域的系统程序，如果不删，会导致一些问题。
 
-**Remember that any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" (even though it ends in "P") should be ignored!**
+**记住！对于任何没有 Product Code，或者 Product Code 为 "CTR-P-CTAP" （即使它也是P结尾的） 的红色title需要跳过！**
 
-You can now update your region changed CFW SysNAND to the latest version
+现在你可以升级你区域变更后的自制系统 SysNAND 到最新的版本
 
-If you experience any strange bugs (especially any related to Super Smash Bros and Monster Hunter 4 if you are on an Old 3DS), you should make a SysNAND backup, then backup your SD card, then try performing a System Format.
+如果你遇到任何奇怪的bug（特别是与Super Smash Bros相关的，在老3DS上的Monster Hunter 4），你需要做好SysNAND备份和SD卡的备份，然后尝试系统格式化。
 
-*For the eShop to be functional (Old 3DS only, New 3DS cannot access eShop after region change), you MUST have [deleted your eShop account](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) before starting then format the system now that you have completed all steps. You will lose all user data such as games, DLC, themes, and saves (unless you back them up with something like [JK Save Manager](https://gbatemp.net/threads/413143/)).*
+*为了使得eShop可以正常使用 （老3DS限定, 新3DS在区域变更后将无法访问eShop）, 在开始之前，你必须 [删除你的eShop账户](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account)，在完成所有步骤之后格式化你的系统。上述操作会丢失所有的用户数据，包括安装在SD卡的3DS游戏，DLC，主题和存档 （除非你使用了类似 [JK Save Manager](https://gbatemp.net/threads/413143/)的工具做了备份）.*
