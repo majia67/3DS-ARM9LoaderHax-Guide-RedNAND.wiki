@@ -1,11 +1,11 @@
-这是变更arm9loaderhax自制系统SysNAND区域的附加章节。我们通过安装一些CIA文件并将希望变更的区域代码注入SecureInfo_A文件来完成。
+本章节是关于变更arm9loaderhax自制系统SysNAND区域的附加章节。我们通过安装一些CIA文件并将希望变更的区域代码注入SecureInfo_A文件来完成这项工作。
 
-**在进行本章节之前，必须完成第五部分并且安装arm9loaderhax和Luma3DS。**
+**在进行本章节之前，你必须完成第五部分并且安装arm9loaderhax和Luma3DS。**
 
 **你必须确认你已经做好了有效的NAND备份 （例如 `sysNAND-A9LHAX.bin`） 以防出现各种错误**
 
-*为了使得eShop可以正常使用 （老3DS限定, 新3DS在区域变更后将无法访问eShop）, 在开始之前，你必须 [删除你的eShop账户](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account)，在完成所有步骤之后格式化你的系统。上述操作会丢失所有的用户数据，包括安装在SD卡的3DS游戏，DLC，主题和存档 （除非你使用了类似 [JK Save Manager](https://gbatemp.net/threads/413143/)的工具做了备份）.*
-请注意区域变更是实验性质的，他会破坏一些现有的功能。
+*为了使得eShop可以正常使用 （老3DS限定, 新3DS在区域变更后将无法访问eShop）, 在开始之前，你必须 [删除你的eShop账户](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account)，在完成所有步骤之后格式化你的系统。上述操作会丢失所有的用户数据，包括安装在SD卡的3DS游戏，DLC，主题和存档 （除非你使用了类似 [JK Save Manager](https://gbatemp.net/threads/413143/)的工具做了备份）。*
+请注意区域变更是实验性质的，它会破坏一些现有的功能。
 
 **Luma3DS现在已经支持跨区游戏和独立[区域模拟](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage)，区域变更已经变得几乎没有必要。**
 
@@ -66,7 +66,7 @@
 11. 启动通过cia安装的FBI
 12. 选择进入 "Titles" 菜单
 
-向下浏览绿色的title直到红色的title出现。这些红色的title是系统title。他们安装在设备内部闪存，而不是在SD卡中。这些红色的系统title几乎都会在上屏幕显示 "Product Code" ，但也有不显示的。 
+向下浏览绿色的title直到红色的title出现。这些红色的title是系统title。它们安装在设备内部闪存，而不是在SD卡中。这些红色的系统title几乎都会在上屏幕显示 "Product Code" ，但也有不显示的。 
 
 **在进行下面的操作时，对于任何没有 Product Code，或者 Product Code 为 "CTR-P-CTAP" 的红色title需要跳过！**
 
