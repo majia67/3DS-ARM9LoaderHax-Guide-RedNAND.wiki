@@ -1,11 +1,11 @@
-### 最后更新：2016年7月7日
-## 本教程尽量保证及时和英文原版同步更新，但是以英文教程为准！刷机有风险，风险需自负！
+### 最后更新：2016年8月5日
+### 本教程尽量保证及时和英文原版同步更新，但是以英文教程为准！刷机有风险，风险需自负！
+### 转载必须遵守[致谢](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Credits)部分的版权约定。
 
-**目前已完成主教程翻译。由于本人时间有限，主教程（Get Started +　Part1~Part5）的更新升级将放在最高优先级，其余辅助章节翻译和更新时间不定。**
-
-**由于Donations页面被人恶意修改，如果曾经向其Bitcoin账户汇款的人，请立即向Bitcoin管理方申诉并尝试追回，我可以提供相关证据辅助。同时我决定关闭wiki的公共编辑权限。如果您有兴趣参与到教程的编辑，可以给我发邮件联系。**
-
-[AGE (a9lh guide enhancement，一个查看本教程的浏览器辅助工具)](http://bob.me.tz/age/)
+目前的更新工作由以下合作者共同负责，如果想承包某个板块请邮件联系我，防止重复劳动：
+* JiaMa: Home, Get Started, Part I ~ Part V
+* EasyWorld: Region Changing
+* MelonGx: 9.2.0 Update（断更，待联系）
 
 [Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)       
 
@@ -31,21 +31,7 @@
 
 C、K和T区的机器可以暂时切换到U、E或J区，不过这超出了本教程的范围。
 
-#### 版权信息
-本教程由Plailect原创，依赖在[#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey)上优化的流程和开发的软件。没有他们本教程不会存在。请参加“致谢”部分查看完整名单。
-
-我（majia67）发起做了翻译，并且我将负责主教程部分全部文字的翻译及定期更新工作。欢迎各位同行参与翻译和更新，并且本wiki目前开放编辑。请遵守Wiki开放编辑的规则，在进行修改之前严格核对原英文教程后再做必要的改动。
-
-在此特别感谢以下同僚的帮助：
-* [MelonGx](https://github.com/MelonGx)
-
-本教程本着共享和帮助他人、降低知识获取难度的原则，允许自由转载，但是必须：
-* 不修改本教程的任何内容
-* 在文末附上本致谢部分及“致谢”一节中的全部内容
-* 附上本教程的网址：https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/
-
-否则视为侵权。
-
+本教程由Plailect原创，依赖在#Cakey on Freenode上优化的流程和开发的软件。没有他们本教程不会存在。请到[致谢](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Credits)部分查看完整名单。
 
 Sha256Sum | Zip压缩文档
 :---: | :---:
