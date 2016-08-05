@@ -8,6 +8,8 @@
 
 老3DS和2DS的内部结构极其相似。本教程中对此唯一需要注意到的地方是：尽管本教程不会让你这么做，但是请记住千万不要在低于6.0.0系统版本的2DS上进行系统格式化，否则你将不能完成系统初始化并被卡在那里。
 
+**你的SD卡分区表格式应该是[MBR，而非GPT](http://www.howtogeek.com/245610/)**。
+
 如果你需要格式化一张新的SD卡，你可以使用[这个](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm)工具将Allocation Unit Size（分配的单元大小）设置成32K。
 
 *以下部分适用于所有类型的设备*
@@ -20,4 +22,4 @@
 
 系统版本是9.3.0~10.7.0：从“第一部分 - 自制程序”开始，完成全部教程。
 
-系统版本是11.0.0：你必须[硬降级你的系统](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)
+系统版本是11.0.0：你必须[降级你的系统](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)
