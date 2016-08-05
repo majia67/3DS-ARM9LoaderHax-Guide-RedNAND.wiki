@@ -17,7 +17,7 @@ Homebrew Launcher（自制程序启动器，HBL）有很多进入或运行方法
 + [smilehax](https://plutooo.github.io/smilehax/) (需要SmileBASIC)
 + [stickerhax](https://github.com/yellows8/stickerhax) (需要**纸片马里奥·贴纸明星**游戏，以及另一台装有HBL的3DS)
 
-**系统版本是11.0.0：你只有先降级你的3DS，才能在之后顺利完成教程的第二部分。**
+**系统版本是11.0.0：你只有先[降级](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Firmware-Downgrade)你的3DS，才能在之后顺利完成教程的第二部分。**
 
 系统版本在9.0.0以下：你可以在[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/9.2.0-Update)找到升级至9.2.0-20版本的教程。Browserhax不支持9.0.0以下版本的系统。
 
