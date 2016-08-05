@@ -1,28 +1,13 @@
-*If I forgot you here, contact me and I'll add your name.*
-+ AHP_Person for the original code.bin
-+ Normmatt for the original load.bin
-+ yellows8 for answering my questions
-+ b1l1s for being fucking amazing
-+ mid-kid for letting us use his channel
-+ Gelex for being fucking amazing
-+ dank101 for testing
-+ Vappy for emotional support
-+ MassExplosion123 for answering questions
-+ Psi-Hate for testing
-+ Shadowtrance for answering questions and testing
-+ icecream for testing
-+ xy2_ for being pretty cool
-+ dukesrg for hosting 2xrsa
-+ s_99 for emotional support
-+ dark_samus for being fucking amazing
-+ Urbanshadow for fixing my python script
-+ Hamcha for Luma3DS Updater
-+ codepoet82 for Luma3DS Updater in CIA format
-+ Mrrraou for helping with support
-+ Raugo for autofirm
-+ Reboot.ms for the modified autofirm version
-+ felipejfc for the a9lhax web compiler
-+ AuroraWright for SafeA9LHInstaller
-+ d0k3 for OTPHelper, Decrypt9WIP, and EmuNAND9
-+ elSeledonio for tip about eShop on Region Changed systems
-+ all of [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) for being awesome
+原版致谢：https://github.com/Plailect/Guide/wiki/Credits
+
+我（majia67）发起做了翻译，并且我将负责主教程部分全部文字的翻译及定期更新工作。欢迎各位同行参与翻译和更新，并且本wiki目前开放编辑。请遵守Wiki开放编辑的规则，在进行修改之前严格核对原英文教程后再做必要的改动。
+
+在此特别感谢以下同僚的帮助：
+* [MelonGx](https://github.com/MelonGx)
+
+本教程本着共享和帮助他人、降低知识获取难度的原则，允许自由转载，但是必须：
+* 不修改本教程的任何内容
+* 在文末附上本致谢部分及“致谢”一节中的全部内容
+* 附上本教程的网址：https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/
+
+否则视为侵权。
