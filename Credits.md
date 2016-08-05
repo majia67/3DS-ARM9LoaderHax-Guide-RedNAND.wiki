@@ -4,7 +4,7 @@
 
 在此特别感谢以下同僚的帮助：
 * [MelonGx](https://github.com/MelonGx)，他翻译了Update 9.2.0部分
-* [EasyWorld]，他翻译了Donations部分
+* [EasyWorld](https://github.com/easyworld)，他翻译了Donations部分
 
 本教程本着共享和帮助他人、降低知识获取难度的原则，允许自由转载，但是必须：
 * 不修改本教程的任何内容
