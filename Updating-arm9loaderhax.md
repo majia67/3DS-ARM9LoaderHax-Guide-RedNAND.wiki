@@ -1,33 +1,35 @@
-The actual installation of arm9loaderhax itself consists of payload files installed into the firmware partitions on your device's NAND chip, which is soldered to the motherboard itself. These payloads are updated rarely and only really serve the purpose of launching `arm9loaderhax.bin` from the SD Card, which is, in our case, Luma3DS.
+arm9loaderhax的安装实际上就是把一些payload文件安装到了你设备NAND的firmware分区中。而NAND是焊接在设备主板上的。这些payload文件几乎很少会被更新，它们存在的目的就是为了运行在SD卡上的`arm9loaderhax.bin`文件。而这个文件在本文中是用来启动Luma3DS的。
 
-So far, arm9loaderhax itself has only been majorly updated once.
+到目前为止arm9loaderhax本身只更新过一次。
 
-The old version of arm9loaderhax (sometimes referred to as "v1" because it was installed using SafeA9LHInstaller v1) was the latest version of [Delebile's initial implementation](https://github.com/delebile/arm9loaderhax).
+老版本的arm9loaderhax（有时会简称“v1”，因为它使用了SafeA9LHInstaller v1安装） 是[Delebile的最初实现](https://github.com/delebile/arm9loaderhax)的最新版本。
 
-The new version of arm9loaderhax (sometimes referred to as "v2" because it is installed using SafeA9LHInstaller v2 or FIRM81 because of its use of 8.1's firmware files to make room for larger payloads) is the latest version of [AuroraWright's Fork](https://github.com/AuroraWright/arm9loaderhax) of [Delebile's initial implementation](https://github.com/delebile/arm9loaderhax).
+新版本的arm9loaderhax（有时会简称“v2”，因为它使用了SafeA9LHInstaller v2或FIRM81，这个版本使用了8.1的系统固件，为其他的payload文件节省出更多的空间）是[AuroraWright的修改版](https://github.com/AuroraWright/arm9loaderhax)。修改版基于[Delebile的最初实现](https://github.com/delebile/arm9loaderhax)。
 
-The advantages to updating at this time are very minor and only really ensure compatibility with future `arm9loaderhax.bin` files, and is as such completely optional.
+（译者注：老版本使用的是9.2的系统固件，体积比8.1的大）
 
-[CtrBootManager9 users, you must use [OperationNT414C's fork of CtrBootManager](https://github.com/OperationNT414C/CtrBootManager/releases/tag/V7) which is compatible with arm9loaderhax v2.
+更新此版本的优点很小，它只是确保与未来开发的 `arm9loaderhax.bin` 文件的兼容性，所以这是完全可选的操作。
 
-Screeninit arm9loaderhax payloads turn on the screen before handing control over to arm9loaderhax.bin (making sure it works with all arm9loaderhax.bin files), while noscreeninit arm9loaderhax payloads do not (allowing arm9loaderhax.bin to control things like brightness during boot). You can choose to use either (the guide used to only have screeninit payloads).
+CtrBootManager9的用户，你必须使用[OperationNT414C的CtrBootManager修改版](https://github.com/OperationNT414C/CtrBootManager/releases/)，它可以兼容arm9loaderhax v2。
 
-#### What you need
+screeninit版本的arm9loaderhax payloads在移交控制权给arm9loaderhax.bin之前点亮屏幕（确保所有的arm9loaderhax.bin文件都有效），而noscreeninit版本的arm9loaderhax payloads不点亮（允许arm9loaderhax.bin自己在启动时控制例如屏幕亮度等）。两者都可使用（本教程只使用screeninit版本）。
 
-* [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
-* The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
-* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
+#### 你需要的文件
 
-#### Instructions
+* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([镜像1](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([镜像2](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* 最新版本的 [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
+* 最新版本的 [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 
-2. Copy `arm9loaderhax.bin` from the SafeA9LHInstaller zip to the `/luma/payloads` root of your SD card
-1. Rename `arm9loaderhax.bin` in `/luma/payloads` to `down_safea9lhinstaller.bin`
-3. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
-4. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
-5. Reinsert your SD card into your 3DS
-6. Boot the device while holding D-Pad down
-7. Press Select to update arm9loaderhax
-8. Power off the device and put your SD card back in your computer
-9. Delete the `a9lh` folder from the root of your SD card
-10. Delete `down_safea9lhinstaller.bin` from `/luma/payloads`
-11. Reinsert your SD card into your 3DS and boot
+#### 操作指南
+
+2. 将SafeA9LHInstaller zip中的 `arm9loaderhax.bin` 解压到SD卡 `/luma/payloads` 目录下
+1. 将 `/luma/payloads` 目录下的 `arm9loaderhax.bin` 重命名成 `down_safea9lhinstaller.bin`
+3. 将 `data_input_v2.zip` 压缩包中的 `a9lh` 文件夹解压到SD卡的根目录下
+4. 解压arm9loaderhax zip下的 `payload_stage1.bin` 和 `payload_stage2.bin` 到SD卡的 `a9lh` 目录下
+5. 将你的SD卡插入3DS
+6. 启动3DS并按住十字键的 `下`
+7. 按 `select` 更新arm9loaderhax
+8. 关机并将SD卡插入你的电脑
+9. 删除SD卡根目录下的 `a9lh` 目录
+10. 将 `down_safea9lhinstaller.bin` 从 `/luma/payloads` 目录删除
+11. 将你的SD卡重新插入3DS并重启
