@@ -4,9 +4,9 @@
 
 如果你的系统版本在 9.0.0 和 10.7.0 之间，你可以根据 [这个](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Get-Started) 教程。    
 
-上述两种都是基于 "FIRM partitions known-plaintext" 破解实现的，关于破解的详情可参考 [这里](https://www.3dbrew.org/wiki/3DS_System_Flaws)。
+下面两种方法都是基于 "FIRM partitions known-plaintext" 破解实现的，关于破解的详情可参考 [这里](https://www.3dbrew.org/wiki/3DS_System_Flaws)。
 
-下面的两个方法在新3DS与老3DS上都适用（虽然使用 DSiWare 的方法会有些限制）。
+这两个方法在新3DS与老3DS上都适用（虽然使用 DSiWare 的方法会有些限制）。
 
 **在 11.0.0 系统使用下面的操作之后，你必须有一个备用的进入Homebrew的方法比如在[准备工作](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Get-Started)中详述的那样，以便进入 homebrew launcher 进行降级。**
 
