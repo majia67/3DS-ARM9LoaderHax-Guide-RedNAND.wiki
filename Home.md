@@ -1,10 +1,10 @@
-### 最后更新：2016年8月5日
+### 最后更新：2016年8月8日
 ### 本教程尽量保证及时和英文原版同步更新，但是以英文教程为准！刷机有风险，风险需自负！
-### 转载必须遵守[致谢](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Credits)部分的版权约定。
+### 转载必须遵守[[致谢|Credits]]部分的版权约定。
 
 目前的更新工作由以下合作者共同负责，如果想承包某个板块请邮件联系我，防止重复劳动：
-* JiaMa: Home, Get Started, Part I ~ Part V
-* EasyWorld: Region Changing
+* JiaMa: Home, Get Started, Part I ~ Part V, FAQ, Troubleshooting
+* EasyWorld: Region Changing, OTP Info, Firmware Downgrade, 
 * MelonGx: 9.2.0 Update（断更，待联系）
 
 [Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)       
@@ -15,11 +15,11 @@
 
 本教程可以帮助你将一个完全没有修改过的装有完整系统软件的3DS变成一个arm9loaderhax破解过的自制系统（你将获得对机器的完全控制，包括往主界面安装软件）。
 
-**有些用户会弄不清他们用的是什么设备。你可以在[这里](https://github.com/Plailect/Guide/wiki/Device-Info)找到各种3DS的照片。**
+**有些用户会弄不清他们用的是什么设备。你可以在[[设备信息|Device-Info]]页面找到各种3DS的照片。**
 
 本教程适用于新3DS，老3DS和2DS，区域为欧版、日版或美版，固件版本在11.0.0及以下。
 
-本教程利用arm9loaderhax，一种最新且最棒的引导自制固件的方法，只需启动时的几毫秒就能让你获得系统几乎全部权限，类似于Wii上面BootMii的作用。这么做的好处非常多，所以建议使用本教程来破解你的3DS，而不是其它那些依赖已经过时的软件（例如menuhax或rxTools）的教程。 （我们在9.2.0的升级教程中使用了rxTools，因为没有其它软件能支持非常旧的系统版本）
+本教程利用arm9loaderhax，一种最新最棒的引导自制固件的方法，只需启动时的几毫秒就能让你获得系统几乎全部权限，类似于Wii上面BootMii的作用。这么做的好处非常多，所以建议使用本教程来破解你的3DS，而不是其它那些依赖已经过时的软件（例如menuhax或rxTools）的教程。 （我们在9.2.0的升级教程中使用了rxTools，因为没有其它软件能支持非常旧的系统版本）
 
 本教程将首先带你进入HomeBrew Launcher（自制程序启动器），降级到系统版本9.2.0以重新开启被禁用的ARM9内核漏洞，降级到系统版本2.1.0以便获得你的3DS所独有的OTP，还原系统版本到9.2.0，并安装arm9loaderhax和Luma3DS以最终永久破解SysNAND（真实系统），获得真正的自制固件。
 
@@ -31,7 +31,7 @@
 
 C、K和T区的机器可以暂时切换到U、E或J区，不过这超出了本教程的范围。
 
-本教程由Plailect原创，依赖在#Cakey on Freenode上优化的流程和开发的软件。没有他们本教程不会存在。请到[致谢](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/Credits)部分查看完整名单。
+本教程由Plailect原创，依赖在#Cakey on Freenode上优化的流程和开发的软件。没有他们本教程不会存在。请到[[致谢|Credits]]部分查看完整名单。
 
 Sha256Sum | Zip压缩文档
 :---: | :---:
