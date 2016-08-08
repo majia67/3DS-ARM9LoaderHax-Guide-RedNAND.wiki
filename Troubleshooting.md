@@ -63,7 +63,7 @@
 
 你可以选择继续写入SysNAND，并自行承担风险；或者尝试将你的固件去碎片化：使用Decrypt9导出你的CTRNAND分区，然后使用类似[OSFMount](http://www.osforensics.com/tools/mount-disk-images.html)的工具在你的电脑上装载，然后使用类似[Defraggler](https://www.piriform.com/defraggler/download/standard)的工具将你装载的CTRNAND分区去碎片化。
 
-## <a name="ts_otp_helper" />OTPHelper/Decrypt9不能回复/找不到我的NAND备份
+## <a name="ts_otp_helper" />OTPHelper/Decrypt9不能恢复/找不到我的NAND备份
 
 1. 确保你的SD卡**根目录**没有名叫"Decrypt9"的文件夹
 1. 尝试重新下载和拷贝OTPHelper的相关文件
@@ -85,7 +85,7 @@
    1. 长按电源键关闭你的3DS。
    2. 按住L+R+A+Up键的同时，按下电源键开机。
    4. 如果进入安全模式，*仅当你有最新固件版本进入HBL的方法，并且能进行降级的情况下*，才升级你的3DS，并再次尝试降级。
-4. 你的3DS可能变砖了。如要获取帮助，请在[#3dshacks on Rizon IRC](https://gate.omicron.pw/)提问。
+4. 你的3DS可能变砖了。如要获取帮助，请到[#3dshacks on Rizon IRC](https://gate.omicron.pw/)提问。
 
 ## <a name="ts_sys_a9lh" />安装完arm9loaderhax后启动到SysNAND黑屏
 
@@ -101,7 +101,7 @@
    2. 将新下载的`arm9loaderhax.bin`拷贝到你的SD卡根目录。
    3. 将SD卡插回3DS，按下电源键开机。
    4. 按A键。你的3DS应该会关机。这表示arm9loaderhax能正常工作，其它文件有损坏。你的机器**没有**变砖。
-3. 你的3DS可能变砖了。如要获取帮助，请在[#3dshacks on Rizon IRC](https://gate.omicron.pw/)提问。
+3. 你的3DS可能变砖了。如需获取帮助，请到[#3dshacks on Rizon IRC](https://gate.omicron.pw/)提问。
 
 ## <a name="ts_sys_blue" />启动时蓝屏（bootrom错误）
 
