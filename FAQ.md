@@ -1,66 +1,66 @@
-+ <a name="faq_latestfw" />**Q:** *I am on the latest firmware version, is my device hackable?*    
-  **A:** See [this](https://www.reddit.com/r/3dshacks/comments/4iry4s/).
++ <a name="faq_latestfw" />**问：** *我的系统是最新版本，可以破解吗？*    
+  **答：** 参见[这里](https://www.reddit.com/r/3dshacks/comments/4iry4s/)。
 
-+ <a name="faq_n3ds" />**Q:** *Do I have to do anything different for New 3DS vs and Old 3DS or 2DS?*    
-  **A:** All device models are done in the same way; OTPHelper autodetects which model you are using and does the correct action for it when you select One Click Setup, including unbricking RedNAND on New 3DS.
++ <a name="faq_n3ds" />**问：** *对于新3DS、老3DS和2DS是否需要做不同的处理？*    
+  **答：** 所有型号均按照同一种方式进行破解；OTPHelper会自动检测你使用的是哪个型号的机器，并在你选择“One Click Setup”（一键安装）时执行相应的操作，包括将你新3DS上变砖的RedNAND修复。
 
-+ <a name="faq_updatecfw" />**Q:** *How do I update Luma3DS?*    
-  **A:** Use Luma3DS Updater
++ <a name="faq_updatecfw" />**问：** *我如何升级Luma3DS？*    
+  **答：** 使用Luma3DS Updater（Luma3DS升级器）。
 
-+ <a name="faq_rednand" />**Q:** *What is the difference between RedNAND and EmuNAND?*    
-  **A:** RedNAND and EmuNAND are both different types of [NAND redirection](http://3dbrew.org/wiki/NAND_Redirection) with small differences in the way they are handled behind the scenes. The main advantage to using RedNAND instead of EmuNAND is that RedNAND will *always* use the smallest [NAND size](https://github.com/Plailect/Guide/wiki/NAND-Size) the device offers, regardless of the size of the SysNAND chip. For example, a New 3DS user with a 1.8GB internal NAND chip will only have to use 1.2GB for all RedNAND backups.
++ <a name="faq_rednand" />**问：** *RedNAND和EmuNAND有什么区别？*    
+  **答：** RedNAND和EmuNAND是[NAND redirection（NAND重定向）](http://3dbrew.org/wiki/NAND_Redirection)的不同实现版本，在具体的处理细节上有一些小的区别。 相比EmuNAND，RedNAND的好处在于，它会*始终*使用设备所能提供的最小的[NAND size（NAND大小）](https://github.com/Plailect/Guide/wiki/NAND-Size)，而不管SysNAND芯片的大小。例如，一个主机内部NAND芯片大小为1.8GB的新3DS用户在进行RedNAND备份的时候，备份大小是1.2GB。
 
-+ <a name="faq_gatewaysky" />**Q:** *I heard about this thing I have to pay for (Gateway, Sky3DS, etc), is that something I need?*    
-  **A:** No. arm9loaderhax is a superior method of loading hax that runs early in boot and opens up the opportunity for things such as true custom firmware.
++ <a name="faq_gatewaysky" />**问：** *我听说做破解需要使用一些有偿的工具(Gateway，Sky3DS，等等)，我是否真的需要用到？*    
+  **A:** 不。arm9loaderhax是一种在启动的早期阶段加载漏洞的高级破解方式，这为制作完全自制的系统固件（即完美破解）提供了可能。
 
-+ <a name="faq_gatewaysaves" />**Q:** *How do I move saves from an existing Gateway setup to device installed games?*    
-  **A:** See [this](https://gbatemp.net/threads/425743/)
++ <a name="faq_gatewaysaves" />**问：** *我如何将Gateway中的游戏存档迁移到机器内安装的游戏中？*    
+  **答：** 参见[这里](https://gbatemp.net/threads/425743/)。
 
-+ <a name="faq_need" />**Q:** *What do I need to do this guide?*    
-  **A:** This guide can be completely done with free software and **(if you are on 10.6.0 or 10.7.0)** a compatible game   
-    *Note: If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.*
++ <a name="faq_need" />**问：** *完成本教程需要哪些东西？*    
+  **答：** 本教程完全可以使用自有软件完成，或者**如果你的系统版本在10.6.0或10.7.0**，还需要一个对应的游戏卡带。 
+    *注意：如果你使用一个游戏做破解，你需要使用它进入HomeBrew Launcher，而不是browserhax或menuhax。当你完成降级到9.2.0之后，你就不再需要使用游戏卡带来完成本教程的剩余部分。*
 
-+ <a name="faq_risky" />**Q:** *How risky is hacking my console?*    
-  **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.
++ <a name="faq_risky" />**问：** *破解我的机器风险有多大？*    
+  **答：** 除非你忽略/跳过所有的安全检查，否则现在*基本上*不可能变砖。
 
-+ <a name="faq_piracy" />**Q:** *Can I pirate games with this?*    
-  **A:** [Yes](https://github.com/Cruel/freeShop/releases). Do not ask me any further questions related to piracy than are answered here, there are plenty of other resources for that.
++ <a name="faq_piracy" />**问：** *我可以用这个破解玩盗版游戏吗？*    
+  **答：** [是的（点开有彩蛋）](https://github.com/Cruel/freeShop/releases)。不要再问我任何有关盗版游戏的相关问题，有很多资料对此有详细阐述。
 
-+ <a name="faq_piracy_online" />**Q:** *Can I play online with pirated games without getting banned?*    
-  **A:** If you installed the CIA file, you won't get banned. If you are using a flashcart, you might be.
++ <a name="faq_piracy_online" />**问：** *我能否在玩盗版游戏的时候联网而不被ban机（机器被任天堂锁定）*    
+  **答：** 如果你是通过CIA来安装游戏，你不会被ban机。如果使用烧录卡，有可能会。
 
-+ <a name="faq_piracy_header" />**Q:** *Do I need this thing I heard about called a private header?*    
-  **A:** Those are only needed for flashcarts, not CIA installed games.
++ <a name="faq_piracy_header" />**问：** *我是否需要使用一个叫做private header（私有头部信息）的东西？*    
+  **答：** 仅当你使用烧录卡的时候需要，用CIA安装游戏不需要。
 
-+ <a name="faq_homebrew" />**Q:** *Can I run awesome homebrew and emulators with this?*    
-  **A:** Yes! Custom Firmware not only enables the Homebrew Launcher, but it also will give you hacks on all versions, which means you keep it forever, even with updates.
++ <a name="faq_homebrew" />**问：** *我可以通过这个破解来运行很棒的自制程序和模拟器吗？*    
+  **答：** 可以！自制固件不仅能运行Homebrew Launcher（HBL），还能让你在任何操作系统版本上都保持破解状态，这就意味着即使你升级系统，破解还存在。
 
-+ <a name="faq_regionfree" />**Q:** *Can I use this to play games from other regions?*    
-  **A:** Luma3DS supports Region Free patches, which enables users to install games from any region without any extra modification or steps.
++ <a name="faq_regionfree" />**问：** *我可以通过这个破解来玩别的区域的游戏么？*    
+  **答：** Luma3DS支持跨区补丁，使得用户可以安装和运行任何区域的游戏，无需额外操作。
 
-+ <a name="faq_updates" />**Q:** *Is it safe to update CFW SysNAND?*    
-  **A:** Yes, but if you are feeling apprehensive you can wait until there is confirmation it works.
++ <a name="faq_updates" />**问：** *升级CFW SysNAND（自制的系统固件）是否安全？*    
+  **答：** 是的，但是如果你很担心出问题，可以等到确认安全的消息出来之后再升级。
 
-+ <a name="faq_support" />**Q:** *Where should I go for support?*    
-  **A:** For support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
++ <a name="faq_support" />**问：** *我应该在哪里获取支持？*    
+  **答：** 请直接联系我或者其它的Channel Operator[#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4)。如果您想联系本教程的翻译人员获取帮助，请直接在Issues中提问，我们会尽快回答您的问题。
 
-+ <a name="faq_le4gbsd" />**Q:** *Can I do this with a 4GB (or smaller) SD card?*    
-  **A:** You might be able to make do with 4GB, but any smaller is pushing it, because the emuNAND itself will take up about 1GB of your card and NAND backups are large. You may have to unmount your SD to transfer files to or from your computer more frequently than the guide instructs. Do so at your own risk.
++ <a name="faq_le4gbsd" />**问：** *我可以使用4GB或更小的SD卡来完成本教程吗？*    
+  **答：** 4GB或许可以，但是如果更小就有点太勉强了，因为EmuNAND本身就会占用掉1GB的存储空间，而NAND备份也很大。你可能需要更经常地将SD卡上的数据导入到电脑中。风险自负。
 
-+ <a name="faq_ge128gbsd" />**Q:** *Can I use a 128 GB (or larger) SD card?*    
-  **A:** Yes, but some users have reported slowdowns when using such large sizes. Note that you cannot format the card with exFAT; you need to format it with FAT32.
++ <a name="faq_ge128gbsd" />**问：** *我能使用128GB或更大的SD卡吗？*    
+  **答：** 可以，但是有些用户反映使用如此大容量的SD卡会造成速度变慢。请不要将你的卡格式化为exFAT格式。你应该把卡格式化为FAT32格式。
 
-+ <a name="faq_movesd" />**Q:** *How do I move to a new SD card at the end of this?*    
-  **A:** Just copy all the files to the new SD card.
++ <a name="faq_movesd" />**问：** *完成本教程后，如果我想更换SD卡该怎么做？*    
+  **答：** 把所有原SD卡上的文件拷贝到新SD卡上就行了。
 
-+ <a name="faq_NNID" />**Q:** *Can I keep my NNID?*    
-  **A:** If you start with an NNID and follow every step, you will end up keeping your NNID at the end.
++ <a name="faq_NNID" />**问：** *我可以保留我的NNID吗？*    
+  **答：** 如果你在教程开始之前已经登录了NNID，并且严格按照教程的步骤进行，完成教程后你的NNID还在。
 
-+ <a name="faq_systransfer" />**Q:** *What about System Transfers?*    
-  **A:** Once you have completed the guide, you can system transfer to and from an arm9loaderhax'd 3DS or 2DS exactly like you would a regular stock console or EmuNAND (you will lose any non-legitimate games/themes/DLC in the transfer; saves will stay even for games that are lost).
++ <a name="faq_systransfer" />**问：** *系统迁移该怎么做？*    
+  **答：** 当你完成本教程之后，你可以从或者迁移到一台做过arm9loaderhax破解的3DS或2DS上，就像你在未破解设备或者EmuNAND上进行的那样（在迁移过程中你会丢失所有的非法游戏/主题/DLC，包括非法游戏在内的存档会保留）。
 
-+ <a name="faq_nopc" />**Q:** *Can I do this without a computer (e.g. an Android phone)?*    
-  **A:** You may be able to complete up to part 3 of the guide (getting emuNAND running). However, part 4 as of now requires a computer to inject FBI into Health & Safety.
++ <a name="faq_nopc" />**问：** *没有电脑也能完成本教程吗（例如用一台安卓手机）？*    
+  **答：** 没有电脑应该至多能完成到第三部分（能运行EmuNAND）。但本教程的第四部分目前需要用一台电脑来将FBI植入Health & Safety应用中。
 
-+ <a name="faq_problem" />**Q:** *Help! Something bad happened and now I cannot boot...*    
-  **A:** Please look at the [[troubleshooting guide|Troubleshooting]].
++ <a name="faq_problem" />**问：** *求助！出了一些意外，我的机器现在启动不了……*    
+  **答：** 参见[[问题排查|Troubleshooting]]。
