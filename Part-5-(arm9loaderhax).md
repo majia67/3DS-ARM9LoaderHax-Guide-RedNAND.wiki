@@ -26,8 +26,8 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 
 #### 你需要
 
-* [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([镜像](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
-* [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([镜像](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
+* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([镜像1](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([镜像2](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([镜像1](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([镜像2](https://drive.google.com/open?id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
 * 最新版的[arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
  + 请阅读步骤概览中有关"screeninit"和"noscreeninit"的说明
 * 最新版的[SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
@@ -38,6 +38,8 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 * 最新版的[Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
 * 最新版的[Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
 * 最新版的[DspDump](https://github.com/Cruel/DspDump/releases)
+* 最新版的[FBI](https://github.com/Steveice10/FBI/releases/)
++ Homebrew [Starter Kit(新手包)](http://smealum.github.io/ninjhax2/starter.zip)
 
 #### 详细步骤
 
@@ -48,11 +50,15 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 2. 从你SD卡根目录删除
 `emergency_SecureInfo_A`、`emergency_movable.sed`、`emergency_title.db`、`emergency_ticket.db`、`NCSD_header_[o/n]3ds.bin`和`firm0firm1.xorpad`文件。
 2. 如果你的SD卡根目录有`EmuNAND9`文件夹，将其删除
+3. 将SD卡根目录下的`3ds`文件夹删除
+1. 解压并复制`starter.zip`里的`starter`文件夹SD卡的根目录
+  + *(这会重置homebrew launcher的应用为默认，之前的那些应用已不再需要)*
 3. 解压缩`data_input_v2.zip`，拷贝`a9lh`文件夹到你的SD卡根目录
 3. 将arm9loaderhax压缩包中的`payload_stage1.bin`和`payload_stage2.bin`拷贝到你SD卡下的`a9lh`目录中
 2. 将SafeA9LHInstaller压缩包中的`arm11.bin`和`arm9.bin`文件拷贝到你的SD卡根目录
 3. 将hblauncher_loader压缩包中的`hblauncher_loader.cia`文件拷贝到你的SD卡根目录
-4. 将Luma3DS Updater压缩包中的`lumaupdate.cia`文件拷贝到你的SD卡根目录
+4. 将Luma3DS Updater压缩包中的`lumaupdater.cia`文件拷贝到你的SD卡根目录
+2. 将FBI压缩包中的`FBI.cia`文件拷贝到你的SD卡根目录
 1. 将Luma3DS压缩包中的`arm9loaderhax.bin`和`luma`文件夹拷贝到你的SD卡根目录
 7. 将Hourglass9压缩包中的`Hourglass9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下，并将其改名为`start_Hourglass9.bin
 7. 将EmuNAND9压缩包中的`EmuNAND9.bin`文件拷贝到你SD卡的`/luma/payloads/`目录下，并将其重命名为`y_EmuNAND9.bin`
@@ -95,6 +101,7 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 2. 选择"SysNAND Restore"
 3. 确认，以便从`emuNAND_original.bin`文件中还原备份
 4. 你的设备现在应该可以正常启动了
+  + 如果你遇到了黑屏, [参考这个问题排查指南](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
 
 ##### 第五节 - 将你SD卡上的RedNAND删除
 
@@ -113,19 +120,23 @@ Screeninit（屏幕初始化） arm9loaderhax payloads会在将控制权交给ar
 14. 将你的SD卡插回你的3DS
 15. 还是在EmuNAND9中，进入EmuNAND Manager Options，给SysNAND做一个备份，起名`sysNAND.bin`
 14. 回到主菜单，按下Select键，弹出SD卡，并插入你的电脑
-17. 将`sysNAND.bin`改名为`sysNAND-A9LHAX.bin`，`sysNAND.bin.sha`改名为`sysNAND-A9LHAX.bin.sha`，并将它们拷贝到你电脑中一个安全的位置；这是一个带有arm9loaderhax的系统备份**（你的备份文件必须与[这个](https://github.com/Plailect/Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
+17. 将`sysNAND.bin`改名为`sysNAND-A9LHAX.bin`，`sysNAND.bin.sha`改名为`sysNAND-A9LHAX.bin.sha`
+18. 将它们拷贝到你电脑中一个安全的位置；这是一个带有arm9loaderhax的系统备份**（你的备份文件必须与[这个](https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/NAND-Size)页面上的某个文件大小相匹配，否则你应该删掉它们并重新做一个！）**
 15. 将SD卡上的`sysNAND-A9LHAX.bin`和`sysNAND-A9LHAX.bin.sha`文件删除
 7. 将你的SD卡插回你的3DS，按下Start键重启
 6. 通过系统设置，将你的自制SysNAND系统升级到最新版本（如果还没有的话）
 8. 打开Health and Safety（现在是FBI）
 9. 选择"SD"
 9. 选择`hblauncher_loader.cia`文件，按A键安装
-9. 选择`lumaupdate.cia`文件，按A键安装
+9. 选择`lumaupdater.cia`文件，按A键安装
 10. 按下home键退出
 10. 在主界面点击HBL的图标，运行HBL
 12. 选择"DSP Dump"
 13. 当提示退出时，按下Start键
-14. 重启！
+14. 重启并按住`start`键来运行Hourglass9
+15. 进入 SysNAND Backup/Restore，然后选择Health&Safety Inject
+16. 选择`hs.app` (第四部分中的注入之前的那个)，然后按`A`确认注入
+17. 在程序主界面按`start`重启！
 
 如果一切都按照计划进行，arm9loaderhax已经安装到了你的设备上；你的RedNAND已被复制到你的SysNAND中，你将不再需要用到RedNAND；你有一个CIA安装器，并能通过主界面运行HBL。你的设备现在能自动启动到自制的SysNAND系统。
 
