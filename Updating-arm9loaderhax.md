@@ -13,6 +13,7 @@ arm9loaderhax的安装实际上就是把一些payload文件安装到了你设备
 #### 你需要的文件
 
 * <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([镜像1](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([镜像2](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([镜像1](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([镜像2](https://drive.google.com/open?id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
 * 最新版本的 [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
 * 最新版本的 [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * 最新版本的 [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
