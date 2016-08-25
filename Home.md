@@ -1,11 +1,12 @@
 ### 最后更新：2016年8月8日
+### 英文原版教程已经完全重写，将于近期对新教程进行翻译并替换老教程！
 ### 本教程尽量保证及时和英文原版同步更新，但是以英文教程为准！刷机有风险，风险需自负！
 ### 转载必须遵守[[致谢|Credits]]部分的版权约定。
 
 目前的更新工作由以下合作者共同负责，如果想承包某个板块请邮件联系我，防止重复劳动：
 * JiaMa: Home, Get Started, Part I ~ Part V, FAQ, Troubleshooting
 * EasyWorld: Region Changing, OTP Info, Firmware Downgrade, 
-* MelonGx: 9.2.0 Update（断更，待联系）
+* MelonGx: 9.2.0 Update（断更）
 
 [Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)       
 
