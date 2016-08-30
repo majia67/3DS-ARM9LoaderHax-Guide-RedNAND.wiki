@@ -8,7 +8,7 @@
   **答：** 使用Luma3DS Updater（Luma3DS升级器）。
 
 + <a name="faq_rednand" />**问：** *RedNAND和EmuNAND有什么区别？*    
-  **答：** RedNAND和EmuNAND是[NAND redirection（NAND重定向）](http://3dbrew.org/wiki/NAND_Redirection)的不同实现版本，在具体的处理细节上有一些小的区别。 相比EmuNAND，RedNAND的好处在于，它会*始终*使用设备所能提供的最小的[NAND size（NAND大小）](https://github.com/Plailect/Guide/wiki/NAND-Size)，而不管SysNAND芯片的大小。例如，一个主机内部NAND芯片大小为1.8GB的新3DS用户在进行RedNAND备份的时候，备份大小是1.2GB。
+  **答：** RedNAND和EmuNAND是[NAND redirection（NAND重定向）](http://3dbrew.org/wiki/NAND_Redirection)的不同实现版本，在具体的处理细节上有一些小的区别。 相比EmuNAND，RedNAND的好处在于，它会*始终*使用设备所能提供的最小的[[NAND size（NAND大小）|NAND-Size]]，而不管SysNAND芯片的大小。例如，一个主机内部NAND芯片大小为1.8GB的新3DS用户在进行RedNAND备份的时候，备份大小是1.2GB。
 
 + <a name="faq_gatewaysky" />**问：** *我听说做破解需要使用一些有偿的工具(Gateway，Sky3DS，等等)，我是否真的需要用到？*    
   **A:** 不。arm9loaderhax是一种在启动的早期阶段加载漏洞的高级破解方式，这为制作完全自制的系统固件（即完美破解）提供了可能。
